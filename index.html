@@ -36,7 +36,7 @@ input,textarea{width:100%;border:1px solid var(--bd);border-radius:12px;padding:
 <section class="hero"><div class="max-w-6xl mx-auto px-4 py-20 md:py-28 grid md:grid-cols-5 gap-10 items-center">
 <div class="md:col-span-3"><span class="chip !bg-white/10 !text-indigo-200" data-en="Type A third-party inspection body">Organisme d’inspection tierce partie de type A</span>
 <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mt-5" data-en="Your trusted partner in <span class='text-indigo-400'>industrial inspection</span>, technical expertise & testing">Votre partenaire de confiance en <span class="text-indigo-400">inspection industrielle</span>, expertise technique & contrôle</h1>
-<p class="mt-5 text-slate-300 text-lg max-w-xl" data-en="Non-destructive testing, lifting equipment inspection and commercial inspection — independent, traceable and accredited by ALGERAC.">Contrôles non destructifs, inspection des appareils de levage et agréage — indépendants, traçables et accrédités par ALGERAC.</p>
+<p class="mt-5 text-slate-300 text-lg max-w-xl" data-en="BECTIM: the accredited inspection body combining technical rigor, responsiveness, traceability and proximity to its clients.">BECTIM : l'organisme d'inspection accrédité qui associe rigueur technique, réactivité, traçabilité et proximité avec le client.</p>
 <div class="mt-8 flex flex-wrap gap-3"><a href="#quote" class="btn" data-en="Get a quote">Demander un devis</a><a href="#domains" class="btn2" data-en="Our activities">Nos activités</a></div></div>
 <div class="md:col-span-2 card !bg-white/5 !border-white/15 p-6 text-white"><div class="flex items-center gap-3"><i data-lucide="shield-check" class="w-10 h-10 text-indigo-300"></i><div><div class="font-bold">ALGERAC N° 2-095</div><div class="text-sm text-slate-300">ISO/IEC 17020:2012</div></div></div>
 <div class="mt-5 text-sm text-slate-300" data-en="Valid 15/09/2026 → 14/09/2029">Valide du 15/09/2026 au 14/09/2029</div></div></div>
@@ -76,7 +76,7 @@ input,textarea{width:100%;border:1px solid var(--bd);border-radius:12px;padding:
 <div class="space-y-2"><div class="font-bold text-white">Contact</div>
 <div><span data-en="Headquarters:">Siège :</span> Rue Ahmed Assas, Villa N° 06, El Harrach, Alger</div>
 <div>Tél : 020 43 45 11 · Mobile : 0555 01 26 73</div>
-<div><a class="underline" href="mailto:bectim_expertise@bectim.com">bectim_expertise@bectim.com</a></div>
+<div><a class="underline" href="mailto:bectim_expertise@yahoo.fr">bectim_expertise@yahoo.fr</a></div>
 <div>bectim_expertise@yahoo.fr · www.bectim.com</div></div>
 <div class="space-y-2"><div class="font-bold text-white" data-en="Navigation">Navigation</div><a class="block" href="#domains" data-en="Domains & Activities">Domaines & Activités</a><a class="block" href="#algerac">ALGERAC</a><a class="block" href="#quote" data-en="Quote">Devis</a>
 <div class="text-xs text-slate-400 pt-3" data-en="Intervention zones: to be confirmed.">Zones d’intervention : à confirmer.</div></div></div>
@@ -109,7 +109,7 @@ if(st==1)h+=`<div class="grid sm:grid-cols-2 gap-3">${S.map((s,i)=>`<button clas
 if(st==2)h+=`<div class="space-y-3"><input id="n" placeholder="${L=='fr'?'Nom / Société':'Name / Company'}"><input id="p" placeholder="${L=='fr'?'Téléphone':'Phone'}"><input id="m" type="email" placeholder="Email"><textarea id="d" rows="3" placeholder="${L=='fr'?'Détails (site, équipement, délai)':'Details (site, equipment, deadline)'}"></textarea><div class="flex justify-between items-center"><button class="mu text-sm" onclick="st=1;E()">← ${L=='fr'?'Retour':'Back'}</button><button class="btn" onclick="sendQ()">${L=='fr'?'Envoyer la demande':'Send request'}</button></div></div>`;
 $('#est').innerHTML=h}
 function sendQ(){const v=i=>$(i).value;const b=`Secteur: ${SEC[sec]?SEC[sec][0]:'-'}\nType: ${S[typ].t[0]}\nNom: ${v('#n')}\nTél: ${v('#p')}\nEmail: ${v('#m')}\n\n${v('#d')}`;
-location.href='mailto:bectim_expertise@bectim.com?subject='+encodeURIComponent('Demande de devis — '+S[typ].t[0])+'&body='+encodeURIComponent(b)}
+location.href='mailto:bectim_expertise@yahoo.fr?subject='+encodeURIComponent('Demande de devis — '+S[typ].t[0])+'&body='+encodeURIComponent(b)}
 $('#lg').onclick=()=>{L=L=='fr'?'en':'fr';$('#lg').textContent=L=='fr'?'EN':'FR';document.documentElement.lang=L;R()};
 R();
 </script></body></html>
