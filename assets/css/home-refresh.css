@@ -1,0 +1,160 @@
+/* Homepage refresh layer: keeps legacy template intact while modernizing layout. */
+:root {
+	--brand-primary: #0d3b66;
+	--brand-secondary: #1d7874;
+	--brand-accent: #f4d35e;
+	--surface-dark: rgba(7, 17, 28, 0.86);
+	--surface-soft: rgba(14, 33, 49, 0.75);
+	--text-strong: #f7fbff;
+	--text-muted: #b7c8d6;
+	--border-soft: rgba(244, 211, 94, 0.28);
+	--shadow-soft: 0 0.8rem 2.1rem rgba(0, 0, 0, 0.26);
+}
+
+#header h1 a {
+	letter-spacing: 0.04em;
+	font-weight: 700;
+}
+
+.menu1 {
+	font-weight: 600;
+	letter-spacing: 0.06em;
+}
+
+#banner {
+	position: relative;
+	overflow: hidden;
+}
+
+#banner::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background:
+		radial-gradient(60rem 60rem at 10% -20%, rgba(244, 211, 94, 0.18), transparent 60%),
+		radial-gradient(45rem 45rem at 90% 0%, rgba(29, 120, 116, 0.2), transparent 58%);
+	pointer-events: none;
+}
+
+#banner .inner {
+	position: relative;
+	z-index: 1;
+}
+
+.logo {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 1rem;
+	flex-wrap: wrap;
+	margin-bottom: 1.25rem;
+}
+
+.icb,
+.slogo img {
+	height: auto;
+	max-height: 170px;
+	max-width: 100%;
+}
+
+.hero-badges {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 0.65rem;
+	margin: 1.2rem 0;
+}
+
+.hero-badges li {
+	background: var(--surface-soft);
+	border: 1px solid var(--border-soft);
+	color: var(--text-strong);
+	padding: 0.4rem 0.9rem;
+	border-radius: 999px;
+	font-size: 0.82rem;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+}
+
+.hero-actions {
+	display: flex;
+	justify-content: center;
+	gap: 0.9rem;
+	flex-wrap: wrap;
+	margin-top: 1.4rem;
+}
+
+.hero-actions a {
+	min-width: 12.5rem;
+	text-align: center;
+	border-radius: 0.35rem;
+}
+
+.hero-actions .button {
+	background: linear-gradient(130deg, var(--brand-secondary), var(--brand-primary));
+	border: 1px solid transparent;
+	box-shadow: var(--shadow-soft);
+}
+
+.hero-actions .button:hover {
+	transform: translateY(-2px);
+}
+
+.hero-actions .button.alt {
+	background: transparent;
+	border-color: var(--border-soft);
+}
+
+.spotlight .content {
+	background: var(--surface-dark);
+	border: 1px solid rgba(255, 255, 255, 0.08);
+	border-radius: 0.7rem;
+	padding: 1.5rem;
+	box-shadow: var(--shadow-soft);
+}
+
+.spotlight .content p,
+#footer p {
+	color: var(--text-muted);
+}
+
+.spotlight .content .special {
+	margin-top: 0.6rem;
+}
+
+#footer .inner {
+	position: relative;
+}
+
+.contact li {
+	line-height: 1.55;
+}
+
+.contact li a {
+	border-bottom-style: dotted;
+}
+
+@media screen and (max-width: 980px) {
+	.spotlight .content {
+		padding: 1.2rem;
+	}
+}
+
+@media screen and (max-width: 736px) {
+	.hero-actions a {
+		width: 100%;
+	}
+
+	.hero-badges {
+		gap: 0.5rem;
+	}
+
+	.hero-badges li {
+		font-size: 0.75rem;
+	}
+
+	.icb,
+	.slogo img {
+		max-height: 130px;
+	}
+}
