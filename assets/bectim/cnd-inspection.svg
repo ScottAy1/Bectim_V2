@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-label="Contrôle Non Destructif CND">
+  <defs>
+    <linearGradient id="cndBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1f47"/>
+      <stop offset="100%" stop-color="#1428a0"/>
+    </linearGradient>
+  </defs>
+  <rect x="64" y="60" width="352" height="480" rx="24" fill="url(#cndBg)" stroke="#0381fe" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="240" cy="240" r="96" fill="none" stroke="#68ddff" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="8 6"/>
+  <circle cx="240" cy="240" r="64" fill="#0381fe" fill-opacity="0.18" stroke="#0381fe" stroke-width="3"/>
+  <path d="M196 240h18l12-28 18 56 14-38 10 10h16" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="240" y="392" text-anchor="middle" font-family="Outfit, Inter, system-ui, sans-serif" font-size="26" font-weight="800" letter-spacing="0.08em" fill="#ffffff">CND · NDT</text>
+  <text x="240" y="424" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="600" letter-spacing="0.14em" fill="#7cc4ff">PT · VT · UT</text>
+  <text x="240" y="468" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="0.1em" fill="#cbd5e1">ALGERAC N° 2-095 · ISO/IEC 17020</text>
+</svg>

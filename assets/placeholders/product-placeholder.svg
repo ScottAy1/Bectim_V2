@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-label="Product placeholder">
+  <defs>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a3140"/>
+      <stop offset="100%" stop-color="#141820"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <rect x="108" y="36" width="264" height="528" rx="34" fill="url(#bodyGrad)" stroke="#475569" stroke-width="3"/>
+  <rect x="122" y="54" width="236" height="492" rx="22" fill="url(#screenGrad)"/>
+  <circle cx="240" cy="76" r="6" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <rect x="166" y="210" width="148" height="148" rx="16" fill="none" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 6"/>
+  <path d="M210 302l22-26 18 20 14-14 26 20H210z" fill="#94a3b8" fill-opacity="0.45"/>
+  <circle cx="222" cy="252" r="10" fill="#94a3b8" fill-opacity="0.45"/>
+  <text x="240" y="395" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="0.14em" fill="#cbd5e1">PRODUCT IMAGE</text>
+  <rect x="200" y="528" width="80" height="4" rx="2" fill="#475569"/>
+</svg>

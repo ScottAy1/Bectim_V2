@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BECTIM — Organisme d’inspection tierce partie de type A accrédité ALGERAC N° 2-095 selon ISO/IEC 17020:2012 à Alger. CND (PT, VT, UT), appareils de levage et agréage.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" href="assets/logo/logo.png">
+  <title>BECTIM — Expertise technique, inspection &amp; contrôle</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Intro: shown once per session, or replayed from the footer. -->
+  <div id="introCurtain" class="intro-curtain" aria-hidden="true">
+    <div class="intro-glow"></div>
+    <div class="intro-streak"></div>
+    <div class="intro-copy">
+      <div class="intro-logo-mask">
+        <div id="tv-logo-wrap">
+          <img
+            id="tv-logo"
+            class="tv-logo-image"
+            src="assets/logo/slogo.png"
+            alt="BECTIM — Inspection">
+        </div>
+      </div>
+      <p id="tv-sub" data-i18n-html="intro.sub">BECTIM <span>• Alger</span></p>
+    </div>
+    <span class="intro-caption" data-i18n="intro.caption">ALGERAC N° 2-095 • ISO/IEC 17020:2012</span>
+    <button id="skipIntro" class="intro-skip" type="button" data-i18n="intro.skip">Passer l'intro</button>
+  </div>
+
+  <!-- HEADER START -->
+  <header id="siteHeader" class="site-header">
+    <nav class="nav-pill" aria-label="Navigation principale" data-i18n-aria="nav.aria">
+      <a class="brand-mark nav-brand-mark" href="#accueil" aria-label="BECTIM, accueil"><img class="nav-brand-logo" src="assets/logo/logo.png" alt="BECTIM"></a>
+      <div class="nav-links">
+        <a href="#catalogue" data-i18n="nav.catalogue">Domaines &amp; Activités</a>
+        <a href="#accessoires" data-i18n="nav.accessories">Méthodes &amp; Équipements</a>
+        <a href="#partenaires" data-i18n="nav.partners">Secteurs &amp; Normes</a>
+        <button id="navAbout" type="button" data-i18n="nav.about">À propos</button>
+        <button id="openPromo" type="button" data-i18n="nav.selection">Portée ALGERAC</button>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <div class="nav-socials" aria-label="Réseaux et liens">
+          <a class="nav-social-link nav-social-facebook" href="https://bectim.com" target="_blank" rel="noopener noreferrer" aria-label="Site officiel BECTIM">
+            <svg class="nav-social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="2" x2="22" y1="12" y2="12"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            <span class="nav-social-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <span class="nav-social-divider" aria-hidden="true"></span>
+        <a id="navEmail" class="button button-email nav-cta" href="mailto:bectim_expertise@bectim.com"><svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span data-i18n="nav.email">E-mail</span></a>
+        <a id="navWhatsApp" class="button button-whatsapp nav-cta" href="#" target="_blank" rel="noopener noreferrer"><svg class="brand-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.08 0C5.52 0 .18 5.34.18 11.9c0 2.1.55 4.15 1.6 5.96L.08 24l6.3-1.65a11.9 11.9 0 0 0 5.7 1.45h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.47-8.42ZM12.09 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.87 9.87 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.92-9.92a9.86 9.86 0 0 1 7.02 2.91 9.86 9.86 0 0 1 2.9 7.02c0 5.47-4.45 9.92-9.93 9.92Zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.47-2.4-1.49-.89-.79-1.49-1.77-1.67-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg><span data-i18n="nav.whatsapp">Devis / WhatsApp</span> <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Choisir la langue" data-i18n-aria="nav.langAria">
+        <button class="lang-btn is-active" type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button class="lang-btn" type="button" data-lang="ar" aria-pressed="false" lang="ar">ع</button>
+      </div>
+      <button id="mobileMenuToggle" class="mobile-menu-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="mobileMenu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="mobile-menu" aria-label="Navigation mobile" aria-hidden="true" inert>
+      <nav class="mobile-menu-links" aria-label="Liens du site">
+        <a href="#catalogue" data-i18n="nav.catalogue">Domaines &amp; Activités</a>
+        <a href="#accessoires" data-i18n="nav.accessories">Méthodes &amp; Équipements</a>
+        <a href="#partenaires" data-i18n="nav.partners">Secteurs &amp; Normes</a>
+        <button id="mobileAbout" type="button" data-i18n="nav.about">À propos</button>
+        <a href="#devenir-partenaire" data-i18n="nav.becomePartner">Pourquoi BECTIM</a>
+        <button id="openPromoMobile" type="button" data-i18n="nav.selection">Portée ALGERAC</button>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="mobile-menu-socials" aria-label="Liens rapides">
+        <a href="https://bectim.com" target="_blank" rel="noopener noreferrer">www.bectim.com ↗</a>
+        <a href="tel:+21320434511">020 43 45 11 ↗</a>
+      </div>
+      <div class="mobile-menu-cta-group">
+        <a id="mobileWhatsApp" class="button button-whatsapp mobile-menu-cta" href="#" target="_blank" rel="noopener noreferrer"><svg class="brand-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.08 0C5.52 0 .18 5.34.18 11.9c0 2.1.55 4.15 1.6 5.96L.08 24l6.3-1.65a11.9 11.9 0 0 0 5.7 1.45h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.47-8.42ZM12.09 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.87 9.87 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.92-9.92a9.86 9.86 0 0 1 7.02 2.91 9.86 9.86 0 0 1 2.9 7.02c0 5.47-4.45 9.92-9.93 9.92Zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.47-2.4-1.49-.89-.79-1.49-1.77-1.67-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg><span data-i18n="nav.whatsapp">Devis / WhatsApp</span> <span aria-hidden="true">↗</span></a>
+        <a id="mobileEmail" class="button button-email mobile-menu-cta" href="mailto:bectim_expertise@bectim.com"><svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span data-i18n="nav.emailDirect">Envoyer un e-mail</span> <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <!-- HEADER END -->
+
+  <!-- MAIN CONTENT START -->
+  <main>
+    <section id="accueil" class="hero-stage comic-stage min-h-screen py-24" aria-label="Présentation BECTIM">
+      <div id="heroSlides" class="hero-slides" aria-live="off"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <div class="hero-ink-overlay" aria-hidden="true"></div>
+      <div class="hero-transition-swipe" aria-hidden="true"></div>
+      <div class="hero-copy max-w-6xl">
+        <span class="eyebrow hero-eyebrow" data-i18n="hero.eyebrow">ORGANISME D’INSPECTION TIERCE PARTIE DE TYPE A</span>
+        <p id="heroKicker" class="hero-kicker"></p>
+        <h1 id="heroTitle" class="hero-title hero-title-has-logo"><img class="hero-title-logo" src="assets/logo/slogo.png" alt="BECTIM — Inspection"></h1>
+        <div id="heroSubtitle" class="hero-subtitle hero-bio w-full max-w-5xl space-y-2.5 text-sm sm:text-base text-white/90 leading-relaxed bg-black/30 backdrop-blur-sm border-l-2 border-[#0381FE] p-4 sm:p-5 my-4">
+          <p>BECTIM : l'organisme d'inspection accrédité qui associe rigueur technique, réactivité, traçabilité et proximité avec le client.</p>
+          <p>BECTIM, basée à Alger, fournit exclusivement des services d’inspection de tierce partie indépendante : contrôle des assemblages soudés par PT, VT et UT, inspection des appareils de levage et agréage des produits manufacturés et agroalimentaires.</p>
+          <p>Accréditée par ALGERAC (N° 2-095) selon la norme ISO/IEC 17020:2012.</p>
+        </div>
+        <div class="hero-cta-group">
+          <a href="#catalogue" class="button hero-cta"><span data-i18n="hero.cta">Nos activités</span> <span aria-hidden="true">↓</span></a>
+          <button id="openAbout" class="button hero-about-btn" type="button"><span data-i18n="hero.aboutBtn">À propos de BECTIM</span> <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="hero-load-status" aria-label="Chargement des présentations">
+          <span class="hero-loading-wheel" aria-hidden="true"></span>
+          <span id="heroLoadLabel">ALGERAC N° 2-095 // ISO 17020</span>
+          <span id="heroLoadStep">01 / 04</span>
+          <span class="hero-loader-track" aria-hidden="true"><i id="heroLoaderFill"></i></span>
+        </div>
+      </div>
+      <aside class="hero-mission-card" aria-live="polite">
+        <span class="mission-card-label" data-i18n="hero.missionLabel">ACCRÉDITATION // ALGERAC N° 2-095</span>
+        <p id="heroMission">ISO/IEC 17020:2012 • TYPE A • ALGERAC N° 2-095 ↗</p>
+      </aside>
+      <div class="hero-bottom">
+        <div class="hero-checkpoints">
+          <span class="hero-checkpoint-caption" data-i18n="hero.checkpoints">DOMAINES</span>
+          <span class="hero-index"><span id="heroCurrent">01</span> <i></i> 04</span>
+        </div>
+        <div id="heroProgress" class="hero-progress" role="group" aria-label="Choisir une présentation"></div>
+        <div class="hero-controls">
+          <button id="heroPrev" type="button" aria-label="Présentation précédente" data-i18n-aria="hero.prevAria">←</button>
+          <button id="heroNext" type="button" aria-label="Présentation suivante" data-i18n-aria="hero.nextAria">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-bar" aria-label="Nos engagements">
+      <div class="trust-bar-inner">
+        <article class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/>
+          </svg>
+          <h3 data-i18n="trust.stockTitle">Accrédité ALGERAC</h3>
+          <p data-i18n="trust.stockDesc">Certificat N° 2-095 · ISO/IEC 17020:2012</p>
+        </article>
+        <article class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m3 7 4.5-2.5L12 7l-4.5 2.5L3 7Z"/><path d="M12 7l4.5-2.5L21 7l-4.5 2.5L12 7Z"/><path d="M3 7v5l4.5 2.5 4.5-2.5V7"/><path d="M12 7v5l4.5 2.5L21 12V7"/><path d="M7.5 14.5v5L12 22l4.5-2.5v-5"/>
+          </svg>
+          <h3 data-i18n="trust.deliveryTitle">Tierce partie Type A</h3>
+          <p data-i18n="trust.deliveryDesc">Précision, indépendance et rigueur technique</p>
+        </article>
+        <article class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5 8 8 0 0 1-3-.6L4 20l1.6-4.2a7.4 7.4 0 0 1-.6-3A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8.5 11.5h.01M12.5 11.5h.01M16.5 11.5h.01"/>
+          </svg>
+          <h3 data-i18n="trust.replyTitle">Contact direct</h3>
+          <p data-i18n-html="trust.replyDesc">Joignez-nous au <a class="ltr-num" href="tel:+213555012673">0555 01 26 73</a></p>
+        </article>
+        <article class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m8 12 2.2 2.2a2 2 0 0 0 2.8 0l1-1"/><path d="m14 13 1.2 1.2a2 2 0 0 0 2.8 0l2-2a2 2 0 0 0 0-2.8l-3-3a2 2 0 0 0-2.8 0L13 7.6"/><path d="m10 11-1.2-1.2a2 2 0 0 0-2.8 0l-2 2a2 2 0 0 0 0 2.8l3 3a2 2 0 0 0 2.8 0L11 16.4"/><path d="m8 6 1-1a2 2 0 0 1 2.8 0l3 3"/>
+          </svg>
+          <h3 data-i18n="trust.b2bTitle">Inspecteurs qualifiés</h3>
+          <p data-i18n="trust.b2bDesc">Formés aux méthodes PT, VT, UT et APL</p>
+        </article>
+        <article class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="7.5" cy="16.5" r="3.5"/><path d="M11 16.5h8l2-3-2-3h-5l-2-3H9"/><path d="M7.5 16.5h.01M16 10.5v3h3"/><path d="M7.5 13V5"/>
+          </svg>
+          <h3 data-i18n="trust.warrantyTitle">Déploiement rapide</h3>
+          <p data-i18n="trust.warrantyDesc">Intervention rapide sur site chez le client</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="catalogue" class="catalogue-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="catalogue.eyebrow">Portée d’accréditation ALGERAC N° 2-095</p>
+        <h2 data-i18n="catalogue.title">Domaines &amp; Activités.</h2>
+        <p data-i18n="catalogue.desc">Sélectionnez une portée d’accréditation pour découvrir nos prestations détaillées et envoyer une demande d’intervention par WhatsApp ou e-mail.</p>
+      </div>
+      <div class="scope-nav-shell">
+        <div id="scopeCategoryFilters" class="scope-category-tabs" role="tablist" aria-label="Filtrer par portée d'accréditation" data-i18n-aria="catalogue.categoryAria"></div>
+        <div id="scopeSubFilters" class="scope-sub-tabs" role="group" aria-label="Filtrer par sous-catégorie" data-i18n-aria="catalogue.subAria"></div>
+      </div>
+      <div id="phoneShowcase" class="phone-showcase"></div>
+    </section>
+
+    <section class="service-band service-details" aria-label="Accréditation ALGERAC">
+      <div class="service-grid">
+        <article class="service-item">
+          <h3 data-i18n="service.distTitle">Accrédité. Indépendant. Fiable.</h3>
+          <p data-i18n="service.distDesc">BECTIM est accréditée par ALGERAC (Département Inspection) selon ISO/IEC 17020:2012 en tant qu’organisme d’inspection de type A.</p>
+        </article>
+        <article class="service-item">
+          <h3 data-i18n="service.warrantyTitle">Reconnaissance EA-MLA · ILAC-MRA</h3>
+          <p data-i18n="service.warrantyDesc">ALGERAC est signataire des accords de reconnaissance internationale EA-MLA et ILAC-MRA garantissant la fiabilité de nos rapports.</p>
+        </article>
+        <article class="service-item">
+          <h3 data-i18n="service.partnerTitle">Certificat ALGERAC N° 2-095</h3>
+          <p data-i18n="service.partnerDesc">Portée couvrant les essais non destructifs (PT, VT, UT), le levage (APL) et l’agréage commercial selon l’annexe technique (Rév 00).</p>
+        </article>
+      </div>
+      <article class="service-sav" aria-labelledby="serviceSavTitle">
+        <h3 id="serviceSavTitle" data-i18n="sav.title">Accréditation ALGERAC &amp; Annexe technique</h3>
+        <p data-i18n-html="sav.p1">L’accréditation <strong>ALGERAC N° 2-095 (ISO/IEC 17020:2012 — Organisme de Type A)</strong> couvre uniquement les activités listées dans l’annexe technique (Rév 00).</p>
+        <p data-i18n-html="sav.p2">Siège social &amp; direction technique :<br>
+          <strong>BECTIM</strong><br>
+          Rue Ahmed Assas, Villa N° 06, El Harrach, Alger<br>
+          Tél. : <span class="ltr-num">020 43 45 11</span> · Mobile : <span class="ltr-num">0555 01 26 73</span><br>
+          E-mail : <a href="mailto:bectim_expertise@bectim.com">bectim_expertise@bectim.com</a> · <a href="mailto:bectim_expertise@yahoo.fr">bectim_expertise@yahoo.fr</a> · Site : <a href="https://bectim.com" target="_blank" rel="noopener noreferrer">www.bectim.com</a>
+        </p>
+        <p data-i18n="sav.p3">Pour toute demande d’intervention ou de devis, précisez votre secteur, le type d’inspection souhaité, le site et le délai envisagé.</p>
+      </article>
+    </section>
+
+    <section id="accessoires" class="accessories-section" aria-labelledby="accessoriesTitle">
+      <header class="accessories-heading">
+        <p class="eyebrow" data-i18n="accessories.eyebrow">MÉTHODES &amp; ÉQUIPEMENTS DE PRÉCISION</p>
+        <h2 id="accessoriesTitle" data-i18n="accessories.title">Instruments adaptés à chaque technique.</h2>
+        <p data-i18n="accessories.desc">Des équipements étalonnés et des procédures normatives reconnues pour chaque intervention sur site.</p>
+      </header>
+      <div class="accessories-grid">
+        <article class="accessory-card">
+          <span class="accessory-number">01</span>
+          <div class="accessory-image-box h-48 w-full bg-[#0D1F47] flex items-center justify-center p-0 mb-5 overflow-hidden relative group">
+            <img src="assets/bectim/photos/pt-penetrant.jpg" alt="Contrôle par ressuage (PT)" class="accessory-image h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-105" loading="lazy">
+          </div>
+          <svg class="accessory-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+          </svg>
+          <h3 data-i18n="accessories.c1Title">Ressuage (PT)</h3>
+          <p data-i18n="accessories.c1Desc">Double mètre, torche, loupe, luxmètre, pyromètre · ASME V / VIII / AWS D1.1 / API 1104</p>
+        </article>
+        <article class="accessory-card">
+          <span class="accessory-number">02</span>
+          <div class="accessory-image-box h-48 w-full bg-[#0D1F47] flex items-center justify-center p-0 mb-5 overflow-hidden relative group">
+            <img src="assets/bectim/photos/vt-welding.jpg" alt="Contrôle visuel (VT) des soudures" class="accessory-image h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-105" loading="lazy">
+          </div>
+          <svg class="accessory-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/>
+          </svg>
+          <h3 data-i18n="accessories.c2Title">Contrôle visuel (VT)</h3>
+          <p data-i18n="accessories.c2Desc">Lampe, loupe, jauge de soudage, thermomètre IR, luxmètre · ASME V / B31.3 / API 650</p>
+        </article>
+        <article class="accessory-card">
+          <span class="accessory-number">03</span>
+          <div class="accessory-image-box h-48 w-full bg-[#0D1F47] flex items-center justify-center p-0 mb-5 overflow-hidden relative group">
+            <img src="assets/bectim/photos/ut-machine.jpg" alt="Appareil de contrôle par ultrasons (UT)" class="accessory-image h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-105" loading="lazy">
+          </div>
+          <svg class="accessory-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 12h3l2-6 3 12 3-8 2 4h7"/>
+          </svg>
+          <h3 data-i18n="accessories.c3Title">Ultrasons (UT)</h3>
+          <p data-i18n="accessories.c3Desc">Appareil UT, palpeurs, blocs de référence, cales étalons · ASTM E164 / E114 / E587</p>
+        </article>
+        <article class="accessory-card">
+          <span class="accessory-number">04</span>
+          <div class="accessory-image-box h-48 w-full bg-[#0D1F47] flex items-center justify-center p-0 mb-5 overflow-hidden relative group">
+            <img src="assets/bectim/photos/apl-crane.jpg" alt="Pont roulant et appareils de levage (APL)" class="accessory-image h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-105" loading="lazy">
+          </div>
+          <svg class="accessory-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 6h16M12 6v6"/><path d="M12 12a3 3 0 1 1-2.5 4.5"/><rect x="6" y="18" width="12" height="3"/>
+          </svg>
+          <h3 data-i18n="accessories.c4Title">Levage (APL)</h3>
+          <p data-i18n="accessories.c4Desc">Ponts roulants, portiques, treuils, chariots élévateurs &amp; nacelles · Décret 91-05</p>
+        </article>
+        <article class="accessory-card">
+          <span class="accessory-number">05</span>
+          <div class="accessory-image-box h-48 w-full bg-[#0D1F47] flex items-center justify-center p-0 mb-5 overflow-hidden relative group">
+            <img src="assets/bectim/photos/agreage-containers.jpg" alt="Conteneurs maritimes et agréage commercial" class="accessory-image h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-105" loading="lazy">
+          </div>
+          <svg class="accessory-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+          </svg>
+          <h3 data-i18n="accessories.c5Title">Agréage commercial</h3>
+          <p data-i18n="accessories.c5Desc">Inspection quantitative et visuelle · Produits manufacturés &amp; agroalimentaires</p>
+        </article>
+      </div>
+      <div class="accessories-cta-wrap">
+        <a id="accessoriesWhatsApp" class="button button-whatsapp accessories-cta" href="#" target="_blank" rel="noopener noreferrer">
+          <svg class="brand-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.08 0C5.52 0 .18 5.34.18 11.9c0 2.1.55 4.15 1.6 5.96L.08 24l6.3-1.65a11.9 11.9 0 0 0 5.7 1.45h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.47-8.42ZM12.09 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.87 9.87 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.92-9.92a9.86 9.86 0 0 1 7.02 2.91 9.86 9.86 0 0 1 2.9 7.02c0 5.47-4.45 9.92-9.93 9.92Zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.47-2.4-1.49-.89-.79-1.49-1.77-1.67-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+          <span data-i18n="accessories.cta">Demander une intervention</span> <span aria-hidden="true">↗</span>
+        </a>
+        <a id="accessoriesEmail" class="button button-email accessories-cta" href="mailto:bectim_expertise@bectim.com">
+          <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span data-i18n="accessories.ctaEmail">Demander un devis par e-mail</span> <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="partenaires" class="partners-section" aria-labelledby="partnersTitle">
+      <header class="partners-heading">
+        <p class="eyebrow" data-i18n="partners.eyebrow">SECTEURS &amp; RÉFÉRENTIELS</p>
+        <h2 id="partnersTitle" data-i18n="partners.title">Nos secteurs d’intervention.</h2>
+        <p data-i18n="partners.desc">BECTIM déploie ses inspecteurs qualifiés sur site pour répondre aux exigences techniques et réglementaires de chaque secteur.</p>
+      </header>
+      <div id="partnerFilters" class="partner-filters" role="group" aria-label="Filtrer par secteur d'intervention">
+        <button class="partner-filter is-active" type="button" data-sector="all" aria-pressed="true" data-i18n="partners.fAll">Tous</button>
+        <button class="partner-filter" type="button" data-sector="energy" aria-pressed="false" data-i18n="partners.fEnergy">Pétrole, gaz &amp; énergie</button>
+        <button class="partner-filter" type="button" data-sector="industry" aria-pressed="false" data-i18n="partners.fIndustry">Industrie &amp; construction métallique</button>
+        <button class="partner-filter" type="button" data-sector="logistics" aria-pressed="false" data-i18n="partners.fLogistics">Logistique &amp; manutention</button>
+        <button class="partner-filter" type="button" data-sector="trade" aria-pressed="false" data-i18n="partners.fTrade">Commerce &amp; agroalimentaire</button>
+      </div>
+      <div id="partnerGrid" class="partner-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="devenir-partenaire" class="become-partner-section" aria-labelledby="becomePartnerTitle">
+      <div class="become-partner-shell">
+        <div class="become-partner-copy">
+          <p class="eyebrow become-partner-eyebrow" data-i18n="becomePartner.eyebrow">POURQUOI CHOISIR BECTIM · ISO/IEC 17020:2012</p>
+          <h2 id="becomePartnerTitle" data-i18n="becomePartner.title">Précision, indépendance et rigueur technique.</h2>
+          <p class="become-partner-lead" data-i18n="becomePartner.desc">BECTIM combine indépendance d’organisme tierce partie de type A, réactivité terrain et traçabilité complète de ses rapports d’inspection. Contactez notre équipe pour planifier une intervention ou obtenir un devis.</p>
+          <div class="become-partner-actions">
+            <a id="becomePartnerEmail" href="mailto:bectim_expertise@bectim.com" class="button become-partner-cta">
+              <span data-i18n="becomePartner.ctaPrimary">Demander une intervention / Devis</span> <span aria-hidden="true">↗</span>
+            </a>
+            <a href="#contact" class="button become-partner-secondary">
+              <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span data-i18n="becomePartner.ctaEmail">Nous contacter directement</span>
+            </a>
+          </div>
+        </div>
+        <div class="become-partner-pillars">
+          <article class="partner-pillar">
+            <span class="partner-pillar-num">01</span>
+            <h3 data-i18n="becomePartner.p1Title">Personnel qualifié</h3>
+            <p data-i18n="becomePartner.p1Desc">Inspecteurs formés aux méthodes PT, VT, UT et APL.</p>
+          </article>
+          <article class="partner-pillar">
+            <span class="partner-pillar-num">02</span>
+            <h3 data-i18n="becomePartner.p2Title">Équipements de précision</h3>
+            <p data-i18n="becomePartner.p2Desc">Instruments adaptés à chaque technique d’inspection.</p>
+          </article>
+          <article class="partner-pillar">
+            <span class="partner-pillar-num">03</span>
+            <h3 data-i18n="becomePartner.p3Title">Rapports traçables &amp; conformes</h3>
+            <p data-i18n="becomePartner.p3Desc">Procédures internes et référentiels normatifs reconnus.</p>
+          </article>
+          <article class="partner-pillar">
+            <span class="partner-pillar-num">04</span>
+            <h3 data-i18n="becomePartner.p4Title">Intervention sur site</h3>
+            <p data-i18n="becomePartner.p4Desc">Déploiement rapide chez le client.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section" aria-labelledby="contactTitle">
+      <div class="contact-heading">
+        <div>
+          <p class="eyebrow" data-i18n="contact.eyebrow">BECTIM · ALGER</p>
+          <h2 id="contactTitle" data-i18n="contact.title">Demander une intervention ou un devis.</h2>
+        </div>
+        <span id="storeStatus" class="store-status" role="status" aria-live="polite">
+          <i aria-hidden="true"></i><span data-i18n="contact.status">ALGERAC N° 2-095 · ISO/IEC 17020:2012</span>
+        </span>
+      </div>
+
+      <div class="contact-panel">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <article class="contact-card">
+              <p class="contact-card-label" data-i18n="contact.distLabel">Siège social</p>
+              <address data-i18n-html="contact.address">Rue Ahmed Assas, Villa N° 06<br>El Harrach, Alger</address>
+              <a id="storeDirections" class="contact-text-link" href="https://www.google.com/maps/search/?api=1&query=Rue+Ahmed+Assas+El+Harrach+Alger" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="contact.gps">Ouvrir l’itinéraire GPS</span> <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+
+            <article class="contact-card">
+              <p class="contact-card-label" data-i18n="contact.generalLabel">Téléphone fixe</p>
+              <div class="contact-phone-row">
+                <a class="contact-phone ltr-num" href="tel:+21320434511">020 43 45 11</a>
+                <button id="copyPhone" class="copy-phone" type="button" aria-live="polite" data-i18n="contact.copy">Copier</button>
+              </div>
+              <a class="contact-email ltr-num" href="mailto:bectim_expertise@bectim.com">bectim_expertise@bectim.com</a>
+              <a class="contact-email contact-email-secondary ltr-num" href="mailto:bectim_expertise@yahoo.fr">bectim_expertise@yahoo.fr</a>
+            </article>
+
+            <article class="contact-card">
+              <p class="contact-card-label" data-i18n="contact.salesLabel">Mobile &amp; Site web</p>
+              <a class="contact-phone ltr-num" href="tel:+213555012673">0555 01 26 73</a>
+              <a class="contact-email ltr-num" href="https://bectim.com" target="_blank" rel="noopener noreferrer">www.bectim.com</a>
+            </article>
+
+            <div class="contact-cta-stack">
+              <a id="contactWhatsapp" class="button contact-whatsapp" href="#" target="_blank" rel="noopener noreferrer">
+                <svg class="brand-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.08 0C5.52 0 .18 5.34.18 11.9c0 2.1.55 4.15 1.6 5.96L.08 24l6.3-1.65a11.9 11.9 0 0 0 5.7 1.45h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.47-8.42ZM12.09 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.87 9.87 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.92-9.92a9.86 9.86 0 0 1 7.02 2.91 9.86 9.86 0 0 1 2.9 7.02c0 5.47-4.45 9.92-9.93 9.92Zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.47-2.4-1.49-.89-.79-1.49-1.77-1.67-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+                <span data-i18n="contact.whatsapp">Contacter sur WhatsApp</span> <span aria-hidden="true">↗</span>
+              </a>
+              <a id="contactEmailBtn" class="button button-email contact-email-btn" href="mailto:bectim_expertise@bectim.com">
+                <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span data-i18n="contact.emailBtn">Demander un devis par e-mail</span> <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-map">
+            <iframe
+              class="contact-map-frame"
+              title="Emplacement de BECTIM à El Harrach, Alger"
+              src="https://www.google.com/maps?q=Rue+Ahmed+Assas+El+Harrach+Alger&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+            <div class="map-overlay">
+              <div class="map-overlay-heading">
+                <div>
+                  <p class="map-store-name">BECTIM</p>
+                  <p class="map-store-address" data-i18n="contact.mapSubtitle">Rue Ahmed Assas, Villa N° 06 · El Harrach, Alger</p>
+                </div>
+              </div>
+              <a id="mapDirections" class="map-directions" href="https://www.google.com/maps/search/?api=1&query=Rue+Ahmed+Assas+El+Harrach+Alger" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="contact.mapBtn">Y aller avec Google Maps</span> <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- MAIN CONTENT END -->
+
+  <!-- Service detail modal with visual and technical specifications. -->
+  <div id="detailModal" class="modal-layer" role="dialog" aria-modal="true" aria-labelledby="detailTitle" aria-hidden="true">
+    <div class="studio-panel" data-lenis-prevent>
+      <button id="closeDetail" class="modal-close" type="button" aria-label="Fermer les détails" data-i18n-aria="modal.closeDetail">×</button>
+      <div class="studio-gallery">
+        <div id="studioViewer" class="studio-viewer">
+          <div class="studio-glow"></div>
+          <img id="detailImage" class="studio-image" src="" alt="">
+        </div>
+      </div>
+      <div class="studio-details">
+        <p id="detailBadge" class="model-badge"></p>
+        <h2 id="detailTitle" class="studio-title"></h2>
+        <p id="detailCondition" class="condition-label"></p>
+        <dl id="detailSpecs" class="spec-table"></dl>
+        <div class="studio-order">
+          <p id="detailPrice" class="price"></p>
+          <div class="studio-order-actions">
+            <a id="detailWhatsApp" class="button button-whatsapp" href="#" target="_blank" rel="noopener"><svg class="brand-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.08 0C5.52 0 .18 5.34.18 11.9c0 2.1.55 4.15 1.6 5.96L.08 24l6.3-1.65a11.9 11.9 0 0 0 5.7 1.45h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.47-8.42ZM12.09 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.87 9.87 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.92-9.92a9.86 9.86 0 0 1 7.02 2.91 9.86 9.86 0 0 1 2.9 7.02c0 5.47-4.45 9.92-9.93 9.92Zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.47-2.4-1.49-.89-.79-1.49-1.77-1.67-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg><span data-i18n="modal.orderWhatsapp">Demander une intervention sur WhatsApp</span> <span aria-hidden="true">↗</span></a>
+            <a id="detailEmail" class="button button-email" href="mailto:bectim_expertise@bectim.com"><svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span data-i18n="modal.orderEmail">Demander par e-mail</span> <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Accredited scope overview modal, opened from navigation. -->
+  <div id="promoModal" class="modal-layer promo-layer" role="dialog" aria-modal="true" aria-labelledby="promoTitle" aria-hidden="true">
+    <div class="promo-panel" data-lenis-prevent>
+      <button id="closePromo" class="modal-close" type="button" aria-label="Fermer la portée" data-i18n-aria="modal.closePromo">×</button>
+      <p class="eyebrow" data-i18n="promo.eyebrow">ALGERAC N° 2-095 · ISO/IEC 17020:2012</p>
+      <h2 id="promoTitle" class="promo-title" data-i18n="promo.title">Portée d’accréditation.</h2>
+      <div id="promoScopeFilters" class="scope-category-tabs promo-scope-tabs" role="tablist" aria-label="Filtrer la portée par catégorie" data-i18n-aria="catalogue.categoryAria"></div>
+      <div id="promoPhones" class="promo-scope-groups"></div>
+    </div>
+  </div>
+
+  <!-- About Us modal opened from the hero section. -->
+  <div id="aboutModal" class="modal-layer about-layer" role="dialog" aria-modal="true" aria-labelledby="aboutModalTitle" aria-hidden="true">
+    <div class="about-panel" data-lenis-prevent>
+      <button id="closeAbout" class="modal-close" type="button" aria-label="Fermer À propos" data-i18n-aria="aboutModal.close">×</button>
+      <p class="eyebrow" data-i18n="aboutModal.eyebrow">À PROPOS · ORGANISME D’INSPECTION TYPE A</p>
+      <h2 id="aboutModalTitle" class="about-modal-title" data-i18n="aboutModal.title">BECTIM.</h2>
+      <p class="about-modal-lead" data-i18n="aboutModal.lead">Précision, indépendance, rigueur — Expertise technique, inspection &amp; contrôle à Alger.</p>
+      <div class="about-stats-grid">
+        <div class="about-stat">
+          <strong class="ltr-num">2-095</strong>
+          <span data-i18n="aboutModal.stat1">Certificat ALGERAC</span>
+        </div>
+        <div class="about-stat">
+          <strong class="ltr-num">17020</strong>
+          <span data-i18n="aboutModal.stat2">Norme ISO/IEC : 2012</span>
+        </div>
+        <div class="about-stat">
+          <strong data-i18n="aboutModal.stat3Val">Type A</strong>
+          <span data-i18n="aboutModal.stat3">Tierce partie · Type A</span>
+        </div>
+      </div>
+      <div class="about-modal-body">
+        <p data-i18n="aboutModal.p1">BECTIM, basée à Alger, fournit exclusivement des services d’inspection de tierce partie indépendante : contrôle des assemblages soudés par PT, VT et UT, inspection des appareils de levage et agréage des produits manufacturés et agroalimentaires.</p>
+        <p data-i18n="aboutModal.p2">BECTIM est accréditée par ALGERAC (Département Inspection) selon ISO/IEC 17020:2012 en tant qu’organisme d’inspection de type A. ALGERAC est signataire des accords de reconnaissance EA-MLA et ILAC-MRA.</p>
+        <p data-i18n="aboutModal.p3">L’accréditation (certificat N° 2-095) couvre uniquement les activités listées dans l’annexe technique (Rév 00).</p>
+      </div>
+      <div class="about-values-row">
+        <span class="about-value-pill" data-i18n="aboutModal.v1">Rigueur technique</span>
+        <span class="about-value-pill" data-i18n="aboutModal.v2">Indépendance Type A</span>
+        <span class="about-value-pill" data-i18n="aboutModal.v3">Traçabilité &amp; Proximité</span>
+      </div>
+      <div class="about-modal-actions">
+        <a href="#contact" class="button button-whatsapp">
+          <span data-i18n="aboutModal.ctaPartner">Demander un devis</span> <span aria-hidden="true">↗</span>
+        </a>
+        <a id="aboutEmailBtn" href="mailto:bectim_expertise@bectim.com" class="button button-email">
+          <span data-i18n="aboutModal.ctaEmail">Nous écrire par e-mail</span> <span aria-hidden="true">↗</span>
+        </a>
+        <a id="aboutCatalogueBtn" href="#catalogue" class="button button-outline">
+          <span data-i18n="aboutModal.ctaCatalogue">Voir nos activités</span> <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick email compose modal so Email buttons work reliably even without a desktop mail client. -->
+  <div id="emailModal" class="modal-layer email-layer" role="dialog" aria-modal="true" aria-labelledby="emailModalTitle" aria-hidden="true">
+    <div class="email-panel" data-lenis-prevent>
+      <button id="closeEmailModal" class="modal-close" type="button" aria-label="Fermer la fenêtre e-mail" data-i18n-aria="emailModal.close">×</button>
+      <p class="eyebrow" data-i18n="emailModal.eyebrow">CONTACT DIRECT PAR E-MAIL</p>
+      <h2 id="emailModalTitle" class="email-modal-title" data-i18n="emailModal.title">Demander un devis / Envoyer un e-mail.</h2>
+      <div class="email-recipient-row">
+        <span class="email-recipient-label" data-i18n="emailModal.toLabel">Destinataire :</span>
+        <strong id="emailModalTo" class="ltr-num">bectim_expertise@bectim.com</strong>
+        <button id="copyEmailAddress" class="copy-phone" type="button" data-i18n="contact.copy">Copier</button>
+      </div>
+      <div class="email-modal-fields">
+        <div class="form-field">
+          <label for="emailModalSubject" data-i18n="emailModal.subjectLabel">Objet</label>
+          <input id="emailModalSubject" type="text">
+        </div>
+        <div class="form-field">
+          <label for="emailModalBody" data-i18n="emailModal.bodyLabel">Message</label>
+          <textarea id="emailModalBody" rows="4"></textarea>
+        </div>
+      </div>
+      <div class="email-modal-actions">
+        <a id="emailOpenGmail" class="button button-whatsapp" href="#" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="emailModal.openGmail">Envoyer via Gmail</span> <span aria-hidden="true">↗</span>
+        </a>
+        <a id="emailOpenOutlook" class="button button-email" href="#" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="emailModal.openOutlook">Envoyer via Outlook</span> <span aria-hidden="true">↗</span>
+        </a>
+        <a id="emailOpenDefault" class="button button-outline" href="#">
+          <span data-i18n="emailModal.openDefault">App E-mail (mailto)</span> <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Notice (Mentions légales) modal opened from the footer. -->
+  <div id="legalModal" class="modal-layer legal-layer" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle" aria-hidden="true">
+    <div class="legal-panel" data-lenis-prevent>
+      <button id="closeLegal" class="modal-close" type="button" aria-label="Fermer les mentions légales" data-i18n-aria="legalModal.close">×</button>
+      <header class="legal-modal-header">
+        <p class="eyebrow" data-i18n="legalModal.eyebrow">BECTIM · INFORMATIONS LÉGALES</p>
+        <h2 id="legalModalTitle" class="legal-modal-title" data-i18n="legalModal.title">Mentions légales</h2>
+        <div class="legal-meta-bar">
+          <span><strong data-i18n="legalModal.siteLabel">Site internet :</strong> <a class="ltr-num" href="https://bectim.com" target="_blank" rel="noopener noreferrer">www.bectim.com</a></span>
+          <span><strong data-i18n="legalModal.updatedLabel">Accréditation :</strong> <span data-i18n="legalModal.updatedDate">ALGERAC N° 2-095 · ISO/IEC 17020:2012</span></span>
+        </div>
+        <p class="legal-ref-note" data-i18n="legalModal.refNote"></p>
+      </header>
+
+      <div id="legalDocument" class="legal-document" lang="fr" dir="ltr">
+        <p class="legal-intro">Les présentes mentions légales informent les visiteurs du site sur l’identité de l’éditeur, la portée d’accréditation et les conditions générales d’utilisation.</p>
+
+        <section class="legal-article">
+          <h3><span>01</span> Éditeur du site</h3>
+          <p>Le site internet <strong>www.bectim.com</strong> est édité par BECTIM. Mentions légales complémentaires à compléter (RC / NIF / NIS).</p>
+          <ul class="legal-list">
+            <li><strong>Raison sociale :</strong> BECTIM</li>
+            <li><strong>Activité :</strong> Expertise technique, inspection &amp; contrôle (Organisme d’inspection tierce partie de type A).</li>
+            <li><strong>Accréditation :</strong> ALGERAC N° 2-095 · ISO/IEC 17020:2012.</li>
+            <li><strong>Siège social :</strong> Rue Ahmed Assas, Villa N° 06, El Harrach, Alger.</li>
+            <li><strong>Adresse électronique :</strong> <a href="mailto:bectim_expertise@bectim.com">bectim_expertise@bectim.com</a> · <a href="mailto:bectim_expertise@yahoo.fr">bectim_expertise@yahoo.fr</a></li>
+            <li><strong>Téléphone :</strong> <a class="ltr-num" href="tel:+21320434511">020 43 45 11</a> · Mobile : <a class="ltr-num" href="tel:+213555012673">0555 01 26 73</a></li>
+          </ul>
+        </section>
+
+        <section class="legal-article">
+          <h3><span>02</span> Portée d’accréditation ALGERAC</h3>
+          <p>BECTIM est accréditée par ALGERAC (Département Inspection) selon ISO/IEC 17020:2012 en tant qu’organisme d’inspection de type A. ALGERAC est signataire des accords de reconnaissance EA-MLA et ILAC-MRA.</p>
+          <p>L’accréditation couvre uniquement les activités listées dans l’annexe technique (Rév 00).</p>
+        </section>
+
+        <section class="legal-article">
+          <h3><span>03</span> Objet du site</h3>
+          <p>Le site <strong>www.bectim.com</strong> présente les domaines d’intervention, les référentiels normatifs appliqués et permet aux professionnels de demander une intervention ou un devis.</p>
+        </section>
+
+        <section class="legal-article">
+          <h3><span>04</span> Propriété intellectuelle</h3>
+          <p>L’ensemble des éléments accessibles sur le site (textes, visuels, logos et mise en forme) est la propriété de BECTIM ou de leurs titulaires respectifs.</p>
+        </section>
+
+        <section class="legal-article">
+          <h3><span>05</span> Données personnelles &amp; Contact</h3>
+          <p>Les coordonnées communiquées lors d’une demande de devis sont utilisées uniquement pour traiter votre demande d’intervention.</p>
+          <div class="legal-contact-card">
+            <strong>BECTIM</strong>
+            <span>Rue Ahmed Assas, Villa N° 06, El Harrach, Alger</span>
+            <span>E-mail : <a href="mailto:bectim_expertise@bectim.com">bectim_expertise@bectim.com</a> · <a href="mailto:bectim_expertise@yahoo.fr">bectim_expertise@yahoo.fr</a></span>
+            <span>Tél. : <a class="ltr-num" href="tel:+21320434511">020 43 45 11</a> · Mobile : <a class="ltr-num" href="tel:+213555012673">0555 01 26 73</a></span>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER START -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div>
+        <a class="brand-mark footer-brand" href="#accueil"><img class="footer-brand-logo" src="assets/logo/logo.png" alt="BECTIM">BECTIM<span>.</span></a>
+        <p class="footer-tagline" data-i18n="footer.tagline">Expertise technique, inspection &amp; contrôle · ALGERAC N° 2-095 · ISO/IEC 17020:2012.</p>
+      </div>
+      <div class="footer-contact">
+        <p class="eyebrow" data-i18n="footer.explore">Navigation</p>
+        <a href="#catalogue" data-i18n="nav.catalogue">Domaines &amp; Activités</a>
+        <a href="#accessoires" data-i18n="nav.accessories">Méthodes &amp; Équipements</a>
+        <a id="footerMaps" href="https://www.google.com/maps/search/?api=1&query=Rue+Ahmed+Assas+El+Harrach+Alger" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+        <a href="#" id="footerWhatsapp" target="_blank" rel="noopener noreferrer"><svg class="brand-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.08 0C5.52 0 .18 5.34.18 11.9c0 2.1.55 4.15 1.6 5.96L.08 24l6.3-1.65a11.9 11.9 0 0 0 5.7 1.45h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.47-8.42ZM12.09 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.87 9.87 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.92-9.92a9.86 9.86 0 0 1 7.02 2.91 9.86 9.86 0 0 1 2.9 7.02c0 5.47-4.45 9.92-9.93 9.92Zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.47-2.4-1.49-.89-.79-1.49-1.77-1.67-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg><span data-i18n="nav.whatsapp">WhatsApp</span> ↗</a>
+        <a href="mailto:bectim_expertise@bectim.com" id="footerEmail"><svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span data-i18n="nav.email">E-mail</span> ↗</a>
+        <p class="eyebrow footer-social-heading" data-i18n="footer.follow">Site officiel</p>
+        <div class="footer-socials" aria-label="Liens BECTIM">
+          <a class="footer-social-link footer-social-facebook" href="https://bectim.com" target="_blank" rel="noopener noreferrer" aria-label="Site officiel BECTIM">
+            <svg class="footer-social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="2" x2="22" y1="12" y2="12"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            <span>www.bectim.com</span>
+            <span class="footer-social-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright">© 2026 BECTIM — Tous droits réservés. Mentions légales : à compléter (RC / NIF / NIS).</span>
+      <div class="footer-bottom-actions">
+        <button id="openLegal" class="footer-legal-btn" type="button">
+          <svg class="footer-legal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span data-i18n="footer.legal">Mentions légales</span>
+        </button>
+        <button id="replayIntro" type="button"><span data-i18n="footer.replay">Revoir l'intro</span> <span aria-hidden="true">↗</span></button>
+      </div>
+    </div>
+  </footer>
+  <!-- FOOTER END -->
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

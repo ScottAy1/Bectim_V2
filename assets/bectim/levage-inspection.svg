@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-label="Inspection des appareils de levage">
+  <defs>
+    <linearGradient id="levBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071229"/>
+      <stop offset="100%" stop-color="#1428a0"/>
+    </linearGradient>
+  </defs>
+  <rect x="64" y="60" width="352" height="480" rx="24" fill="url(#levBg)" stroke="#0381fe" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M150 185h180M240 185v58" fill="none" stroke="#68ddff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M240 243a22 22 0 1 1-18 34" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  <rect x="176" y="290" width="128" height="44" rx="8" fill="#0381fe" fill-opacity="0.22" stroke="#0381fe" stroke-width="3"/>
+  <text x="240" y="392" text-anchor="middle" font-family="Outfit, Inter, system-ui, sans-serif" font-size="25" font-weight="800" letter-spacing="0.06em" fill="#ffffff">LEVAGE · APL</text>
+  <text x="240" y="424" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="600" letter-spacing="0.12em" fill="#7cc4ff">DÉCRET 91-05 · ISO 4310</text>
+  <text x="240" y="468" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="0.1em" fill="#cbd5e1">ALGERAC N° 2-095 · ISO/IEC 17020</text>
+</svg>
