@@ -611,8 +611,27 @@ html.menu-open .nav-pill { border-color: rgb(255 255 255 / 9%); background: var(
 }
 .word-mask { display: inline-block; padding-bottom: .06em; overflow: hidden; vertical-align: top; }
 .word { display: inline-block; will-change: transform; }
-.hero-title.hero-title-has-logo { margin: .2rem 0 .4rem; line-height: 1; }
-.hero-title-logo { width: clamp(14rem, 30vw, 27rem); height: auto; filter: drop-shadow(0 10px 30px rgb(0 0 0 / 50%)); }
+.hero-title.hero-title-has-logo { position: relative; isolation: isolate; margin: .2rem 0 .4rem; line-height: 1; }
+/* Dark halo behind the wordmark so it separates from the busy hero photo */
+.hero-title.hero-title-has-logo::before {
+  content: "";
+  position: absolute;
+  inset: -35% -20% -35% -12%;
+  z-index: -1;
+  background: radial-gradient(ellipse at 40% 50%, rgb(0 0 0 / 72%) 0%, rgb(0 0 0 / 45%) 40%, transparent 72%);
+  pointer-events: none;
+}
+.hero-title-logo {
+  position: relative;
+  width: clamp(17rem, 36vw, 33rem);
+  height: auto;
+  filter:
+    brightness(1.15)
+    drop-shadow(0 0 1px rgb(0 0 0 / 95%))
+    drop-shadow(0 2px 4px rgb(0 0 0 / 85%))
+    drop-shadow(0 12px 32px rgb(0 0 0 / 70%))
+    drop-shadow(0 0 22px rgb(226 200 146 / 35%));
+}
 .hero-subtitle {
   max-width: 560px;
   margin: 1.4rem 0 1.8rem;
