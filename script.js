@@ -11,7 +11,8 @@
     commercialEmail: "bectim_expertise@bectim.com",
     secondaryEmail: "bectim_expertise@yahoo.fr",
     phoneDisplay: "020 43 45 11",
-    mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rue+Ahmed+Assas+El+Harrach+Alger"
+    mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rue+Ahmed+Assas+El+Harrach+Alger",
+    linkedinUrl: "https://dz.linkedin.com/company/eurl-bectim"
   };
 
   // Hero slides presenting BECTIM's accredited inspection domains.
@@ -21,15 +22,15 @@
       progressLabel: "BECTIM",
       kicker: "ALGERAC N° 2-095 · ISO/IEC 17020:2012",
       title: "BECTIM",
-      titleLogo: "assets/logo/slogo.png",
+      titleLogo: "assets/logo/slogo-clean.png",
       titleLogoAlt: "BECTIM — Inspection",
       subtitle: [
-        "BECTIM : l'organisme d'inspection accrédité qui associe rigueur technique, réactivité, traçabilité et proximité avec le client.",
-        "BECTIM, basée à Alger, fournit exclusivement des services d’inspection de tierce partie indépendante : contrôle des assemblages soudés par PT, VT et UT, inspection des appareils de levage et agréage des produits manufacturés et agroalimentaires.",
+        "BECTIM : l'organisme d'inspection accrédité ISO 17020 qui associe rigueur technique, réactivité, traçabilité et proximité avec le client.",
+        "BECTIM, basée à Alger, fournit exclusivement des services d’inspection indépendants : contrôle des assemblages soudés par PT, VT et UT, inspection des appareils de levage et agréage des produits manufacturés et agroalimentaires.",
         "Accréditée par ALGERAC (Département Inspection) selon ISO/IEC 17020:2012 — certificat N° 2-095."
       ],
-      mission: "ISO/IEC 17020:2012 • TYPE A • ALGERAC N° 2-095 ↗",
-      loadLabel: "ALGERAC N° 2-095 // TYPE A",
+      mission: "ISO/IEC 17020:2012 • ACCRÉDITÉ • ALGERAC N° 2-095 ↗",
+      loadLabel: "ALGERAC N° 2-095 // ISO 17020",
       image: "assets/bectim/photos/ut-pipeline.jpg",
       foreground: "assets/bectim/cnd-inspection.svg",
       foregroundAlt: "BECTIM Contrôle Non Destructif"
@@ -110,7 +111,7 @@
       subName: "Ressuage (PT)",
       model: "Contrôle par ressuage (PT)",
       badge: "PORTÉE CND · SOUS-CATÉGORIE PT · ALGERAC N° 2-095",
-      condition: "Tierce partie Type A · ISO/IEC 17020:2012",
+      condition: "Organisme accrédité · ISO/IEC 17020:2012",
       price: "Sur devis",
       summary: "Assemblages soudés : en fabrication, en exploitation, après réparation, périodique.",
       image: "assets/bectim/photos/pt-penetrant.jpg",
@@ -121,7 +122,7 @@
         battery: "ALGERAC N° 2-095",
         storage: "PRO-INS-PT-001",
         network: "En fabrication, en exploitation, après réparation, périodique",
-        protection: "Organisme d’inspection tierce partie de type A",
+        protection: "Organisme d’inspection accrédité ISO 17020",
         warranty: "Rapport traçable & conforme ISO/IEC 17020:2012"
       }
     },
@@ -132,7 +133,7 @@
       subName: "Visuel (VT)",
       model: "Contrôle visuel (VT)",
       badge: "PORTÉE CND · SOUS-CATÉGORIE VT · ALGERAC N° 2-095",
-      condition: "Tierce partie Type A · ISO/IEC 17020:2012",
+      condition: "Organisme accrédité · ISO/IEC 17020:2012",
       price: "Sur devis",
       summary: "Assemblages soudés des équipements et installations industrielles.",
       image: "assets/bectim/photos/vt-welding.jpg",
@@ -143,7 +144,7 @@
         battery: "ALGERAC N° 2-095",
         storage: "PVT.TECH.022",
         network: "Équipements et installations industrielles",
-        protection: "Organisme d’inspection tierce partie de type A",
+        protection: "Organisme d’inspection accrédité ISO 17020",
         warranty: "Rapport traçable & conforme ISO/IEC 17020:2012"
       }
     },
@@ -154,7 +155,7 @@
       subName: "Ultrasons (UT)",
       model: "Contrôle par ultrasons (UT)",
       badge: "PORTÉE CND · SOUS-CATÉGORIE UT · ALGERAC N° 2-095",
-      condition: "Tierce partie Type A · ISO/IEC 17020:2012",
+      condition: "Organisme accrédité · ISO/IEC 17020:2012",
       price: "Sur devis",
       summary: "Détection de défauts dans les assemblages soudés, mesure d’épaisseur.",
       image: "assets/bectim/photos/ut-pipeline.jpg",
@@ -165,7 +166,7 @@
         battery: "ALGERAC N° 2-095",
         storage: "PUT.TECH.021",
         network: "Détection de défauts & mesure d’épaisseur",
-        protection: "Organisme d’inspection tierce partie de type A",
+        protection: "Organisme d’inspection accrédité ISO 17020",
         warranty: "Rapport traçable & conforme ISO/IEC 17020:2012"
       }
     },
@@ -187,7 +188,7 @@
         battery: "ALGERAC N° 2-095",
         storage: "PAPL.Tech.018",
         network: "Ponts et portiques roulants, treuils",
-        protection: "Organisme d’inspection tierce partie de type A",
+        protection: "Organisme d’inspection accrédité ISO 17020",
         warranty: "Rapport traçable & conforme ISO/IEC 17020:2012"
       }
     },
@@ -209,7 +210,7 @@
         battery: "ALGERAC N° 2-095",
         storage: "PAPL.Tech.018",
         network: "Chariots élévateurs, nacelles",
-        protection: "Organisme d’inspection tierce partie de type A",
+        protection: "Organisme d’inspection accrédité ISO 17020",
         warranty: "Rapport traçable & conforme ISO/IEC 17020:2012"
       }
     },
@@ -231,7 +232,7 @@
         battery: "ALGERAC N° 2-095",
         storage: "PAG.TECH.019 / .019.02",
         network: "Inspection quantitative et visuelle",
-        protection: "Organisme d’inspection tierce partie de type A",
+        protection: "Organisme d’inspection accrédité ISO 17020",
         warranty: "Rapport traçable & conforme ISO/IEC 17020:2012"
       }
     },
@@ -253,7 +254,7 @@
         battery: "ALGERAC N° 2-095",
         storage: "PAG.TECH.019 / .019.01",
         network: "Inspection quantitative et visuelle",
-        protection: "Organisme d’inspection tierce partie de type A",
+        protection: "Organisme d’inspection accrédité ISO 17020",
         warranty: "Rapport traçable & conforme ISO/IEC 17020:2012"
       }
     }
@@ -291,7 +292,7 @@
     fr: {
       meta: {
         title: "BECTIM — Expertise technique, inspection & contrôle",
-        description: "BECTIM — Organisme d’inspection tierce partie de type A accrédité ALGERAC N° 2-095 selon ISO/IEC 17020:2012 à Alger. CND (PT, VT, UT), appareils de levage et agréage."
+        description: "BECTIM — Organisme d’inspection accrédité ISO 17020 par ALGERAC (N° 2-095) à Alger. CND (PT, VT, UT), appareils de levage et agréage."
       },
       intro: {
         sub: "BECTIM <span>• Alger</span>",
@@ -315,7 +316,7 @@
         closeMenu: "Fermer le menu"
       },
       hero: {
-        eyebrow: "ORGANISME D’INSPECTION TIERCE PARTIE DE TYPE A",
+        eyebrow: "ORGANISME D’INSPECTION ACCRÉDITÉ ISO 17020",
         cta: "Nos activités",
         aboutBtn: "À propos de BECTIM",
         missionLabel: "ACCRÉDITATION // ALGERAC N° 2-095",
@@ -327,7 +328,7 @@
       trust: {
         stockTitle: "Accrédité ALGERAC",
         stockDesc: "Certificat N° 2-095 · ISO/IEC 17020:2012",
-        deliveryTitle: "Tierce partie Type A",
+        deliveryTitle: "Accrédité ISO 17020",
         deliveryDesc: "Précision, indépendance et rigueur technique",
         replyTitle: "Contact direct",
         replyDesc: 'Joignez-nous au <a class="ltr-num" href="tel:+213555012673">0555 01 26 73</a>',
@@ -352,7 +353,7 @@
         zoomHint: "Cliquez pour zoomer · glissez pour explorer",
         sheetTitle: "Fiche technique",
         sheetRef: "Procédure",
-        sheetFooter: "Annexe technique Rév 00 · Organisme de type A",
+        sheetFooter: "Annexe technique Rév 00 · ISO 17020",
         expand: "Agrandir la fiche",
         selection: "Votre sélection"
       },
@@ -421,7 +422,7 @@
       },
       service: {
         distTitle: "Accrédité. Indépendant. Fiable.",
-        distDesc: "BECTIM est accréditée par ALGERAC (Département Inspection) selon ISO/IEC 17020:2012 en tant qu’organisme d’inspection de type A.",
+        distDesc: "BECTIM est accréditée par ALGERAC (Département Inspection) en tant qu’organisme d’inspection accrédité selon la norme ISO/IEC 17020:2012.",
         warrantyTitle: "Reconnaissance EA-MLA · ILAC-MRA",
         warrantyDesc: "ALGERAC est signataire des accords de reconnaissance internationale EA-MLA et ILAC-MRA garantissant la fiabilité de nos rapports.",
         partnerTitle: "Certificat ALGERAC N° 2-095",
@@ -429,7 +430,7 @@
       },
       sav: {
         title: "Accréditation ALGERAC & Annexe technique",
-        p1: "L’accréditation <strong>ALGERAC N° 2-095 (ISO/IEC 17020:2012 — Organisme de Type A)</strong> couvre uniquement les activités listées dans l’annexe technique (Rév 00).",
+        p1: "L’accréditation <strong>ALGERAC N° 2-095 (Organisme d’inspection accrédité ISO/IEC 17020:2012)</strong> couvre uniquement les activités listées dans l’annexe technique (Rév 00).",
         p2: 'Siège social & direction technique :<br><strong>BECTIM</strong><br>Rue Ahmed Assas, Villa N° 06, El Harrach, Alger<br>Tél. : <span class="ltr-num">020 43 45 11</span> · Mobile : <span class="ltr-num">0555 01 26 73</span><br>E-mail : <a href="mailto:bectim_expertise@bectim.com">bectim_expertise@bectim.com</a> · <a href="mailto:bectim_expertise@yahoo.fr">bectim_expertise@yahoo.fr</a> · Site : <a href="https://bectim.com" target="_blank" rel="noopener noreferrer">www.bectim.com</a>',
         p3: "Pour toute demande d’intervention ou de devis, précisez votre secteur, le type d’inspection souhaité, le site et le délai envisagé.",
         pdfLabel: "Certificat ALGERAC N° 2-095 & Annexe technique (Rév 00)",
@@ -456,7 +457,7 @@
       becomePartner: {
         eyebrow: "POURQUOI CHOISIR BECTIM · ISO/IEC 17020:2012",
         title: "Précision, indépendance et rigueur technique.",
-        desc: "BECTIM combine indépendance d’organisme tierce partie de type A, réactivité terrain et traçabilité complète de ses rapports d’inspection. Contactez notre équipe pour planifier une intervention ou obtenir un devis.",
+        desc: "BECTIM, organisme d’inspection accrédité ISO 17020, combine indépendance, réactivité terrain et traçabilité complète de ses rapports d’inspection. Contactez notre équipe pour planifier une intervention ou obtenir un devis.",
         ctaPrimary: "Demander une intervention / Devis",
         ctaEmail: "Nous contacter directement",
         p1Title: "Personnel qualifié",
@@ -489,7 +490,8 @@
         copy: "Copier",
         copied: "Copié ✓",
         copyFailed: "Copie impossible",
-        salesLabel: "Mobile & Site web",
+        salesLabel: "Mobile, Site web & LinkedIn",
+        linkedin: "LinkedIn · BECTIM",
         whatsapp: "Contacter sur WhatsApp",
         emailBtn: "Demander un devis par e-mail",
         mapSubtitle: "Rue Ahmed Assas, Villa N° 06 · El Harrach, Alger",
@@ -520,27 +522,27 @@
       },
       aboutModal: {
         close: "Fermer À propos",
-        eyebrow: "À PROPOS · ORGANISME D’INSPECTION TYPE A",
+        eyebrow: "À PROPOS · ORGANISME D’INSPECTION ACCRÉDITÉ ISO 17020",
         title: "BECTIM.",
         lead: "Précision, indépendance, rigueur — Expertise technique, inspection & contrôle à Alger.",
         stat1: "Certificat ALGERAC",
         stat2: "Norme ISO/IEC : 2012",
-        stat3Val: "Type A",
-        stat3: "Tierce partie · Type A",
-        p1: "BECTIM, basée à Alger, fournit exclusivement des services d’inspection de tierce partie indépendante : contrôle des assemblages soudés par PT, VT et UT, inspection des appareils de levage et agréage des produits manufacturés et agroalimentaires.",
-        p2: "BECTIM est accréditée par ALGERAC (Département Inspection) selon ISO/IEC 17020:2012 en tant qu’organisme d’inspection de type A. ALGERAC est signataire des accords de reconnaissance EA-MLA et ILAC-MRA.",
+        stat3Val: "Accrédité",
+        stat3: "ALGERAC · ISO 17020",
+        p1: "BECTIM, basée à Alger, fournit exclusivement des services d’inspection indépendants : contrôle des assemblages soudés par PT, VT et UT, inspection des appareils de levage et agréage des produits manufacturés et agroalimentaires.",
+        p2: "BECTIM est un organisme d’inspection accrédité ISO 17020 par ALGERAC (Département Inspection, ISO/IEC 17020:2012). ALGERAC est signataire des accords de reconnaissance EA-MLA et ILAC-MRA.",
         p3: "L’accréditation (certificat N° 2-095) couvre uniquement les activités listées dans l’annexe technique (Rév 00).",
         v1: "Rigueur technique",
-        v2: "Indépendance Type A",
+        v2: "Accrédité ISO 17020",
         v3: "Traçabilité & Proximité",
         ctaPartner: "Demander un devis",
         ctaEmail: "Nous écrire par e-mail",
         ctaCatalogue: "Voir nos activités"
       },
       footer: {
-        tagline: "Expertise technique, inspection & contrôle · ALGERAC N° 2-095 · ISO/IEC 17020:2012.",
+        tagline: "Organisme d’inspection accrédité ISO 17020 · ALGERAC N° 2-095 · ISO/IEC 17020:2012.",
         explore: "Navigation",
-        follow: "Site officiel",
+        follow: "Réseaux",
         legal: "Mentions légales",
         replay: "Revoir l'intro",
         copyright: "© 2026 BECTIM — Tous droits réservés. Mentions légales : à compléter (RC / NIF / NIS)."
@@ -597,12 +599,12 @@
           kicker: "ALGERAC N° 2-095 · ISO/IEC 17020:2012",
           title: "BECTIM",
           subtitle: [
-            "BECTIM : l'organisme d'inspection accrédité qui associe rigueur technique, réactivité, traçabilité et proximité avec le client.",
-            "BECTIM, basée à Alger, fournit exclusivement des services d’inspection de tierce partie indépendante : contrôle des assemblages soudés par PT, VT et UT, inspection des appareils de levage et agréage des produits manufacturés et agroalimentaires.",
+            "BECTIM : l'organisme d'inspection accrédité ISO 17020 qui associe rigueur technique, réactivité, traçabilité et proximité avec le client.",
+            "BECTIM, basée à Alger, fournit exclusivement des services d’inspection indépendants : contrôle des assemblages soudés par PT, VT et UT, inspection des appareils de levage et agréage des produits manufacturés et agroalimentaires.",
             "Accréditée par ALGERAC (Département Inspection) selon ISO/IEC 17020:2012 — certificat N° 2-095."
           ],
-          mission: "ISO/IEC 17020:2012 • TYPE A • ALGERAC N° 2-095 ↗",
-          loadLabel: "ALGERAC N° 2-095 // TYPE A"
+          mission: "ISO/IEC 17020:2012 • ACCRÉDITÉ • ALGERAC N° 2-095 ↗",
+          loadLabel: "ALGERAC N° 2-095 // ISO 17020"
         },
         {
           progressLabel: "CND (PT · VT · UT)",
@@ -634,7 +636,7 @@
     en: {
       meta: {
         title: "BECTIM — Technical expertise, inspection & testing",
-        description: "BECTIM — Type A third-party inspection body accredited by ALGERAC N° 2-095 under ISO/IEC 17020:2012 in Algiers. NDT (PT, VT, UT), lifting equipment, and commercial goods inspection."
+        description: "BECTIM — ISO 17020 accredited inspection body by ALGERAC (N° 2-095) in Algiers. NDT (PT, VT, UT), lifting equipment, and commercial goods inspection."
       },
       intro: {
         sub: "BECTIM <span>• Algiers</span>",
@@ -658,7 +660,7 @@
         closeMenu: "Close menu"
       },
       hero: {
-        eyebrow: "TYPE A THIRD-PARTY INSPECTION BODY",
+        eyebrow: "ISO 17020 ACCREDITED INSPECTION BODY",
         cta: "Our activities",
         aboutBtn: "About BECTIM",
         missionLabel: "ACCREDITATION // ALGERAC N° 2-095",
@@ -670,7 +672,7 @@
       trust: {
         stockTitle: "ALGERAC Accredited",
         stockDesc: "Certificate N° 2-095 · ISO/IEC 17020:2012",
-        deliveryTitle: "Type A Third-Party",
+        deliveryTitle: "ISO 17020 Accredited",
         deliveryDesc: "Precision, independence and technical rigor",
         replyTitle: "Direct Contact",
         replyDesc: 'Reach us at <a class="ltr-num" href="tel:+213555012673">0555 01 26 73</a>',
@@ -695,7 +697,7 @@
         zoomHint: "Click to zoom · drag to explore",
         sheetTitle: "Spec sheet",
         sheetRef: "Procedure",
-        sheetFooter: "Technical annex Rev 00 · Type A body",
+        sheetFooter: "Technical annex Rev 00 · ISO 17020",
         expand: "Expand sheet",
         selection: "Your selection"
       },
@@ -764,7 +766,7 @@
       },
       service: {
         distTitle: "Accredited. Independent. Reliable.",
-        distDesc: "BECTIM is accredited by ALGERAC (Inspection Department) under ISO/IEC 17020:2012 as a type A inspection body.",
+        distDesc: "BECTIM is an ISO 17020 accredited inspection body accredited by ALGERAC (Inspection Department) under ISO/IEC 17020:2012.",
         warrantyTitle: "EA-MLA · ILAC-MRA Recognition",
         warrantyDesc: "ALGERAC is signatory to the EA-MLA and ILAC-MRA mutual recognition agreements ensuring international confidence in our reports.",
         partnerTitle: "ALGERAC Certificate N° 2-095",
@@ -772,7 +774,7 @@
       },
       sav: {
         title: "ALGERAC Accreditation & Technical Annex",
-        p1: "Accreditation <strong>ALGERAC N° 2-095 (ISO/IEC 17020:2012 — Type A Body)</strong> covers only the activities listed in the technical annex (Rev 00).",
+        p1: "Accreditation <strong>ALGERAC N° 2-095 (ISO/IEC 17020:2012 Accredited Inspection Body)</strong> covers only the activities listed in the technical annex (Rev 00).",
         p2: 'Headquarters & technical office:<br><strong>BECTIM</strong><br>Rue Ahmed Assas, Villa N° 06, El Harrach, Algiers<br>Tel: <span class="ltr-num">020 43 45 11</span> · Mobile: <span class="ltr-num">0555 01 26 73</span><br>Email: <a href="mailto:bectim_expertise@bectim.com">bectim_expertise@bectim.com</a> · <a href="mailto:bectim_expertise@yahoo.fr">bectim_expertise@yahoo.fr</a> · Website: <a href="https://bectim.com" target="_blank" rel="noopener noreferrer">www.bectim.com</a>',
         p3: "When requesting an intervention or quote, please specify your sector, inspection type, site location, and target schedule.",
         pdfLabel: "ALGERAC Certificate N° 2-095 & Technical Annex (Rev 00)",
@@ -799,7 +801,7 @@
       becomePartner: {
         eyebrow: "WHY CHOOSE BECTIM · ISO/IEC 17020:2012",
         title: "Precision, independence, rigor.",
-        desc: "BECTIM combines Type A third-party independence, rapid field readiness, and traceable compliant reports. Contact our team to schedule an intervention or request a quote.",
+        desc: "BECTIM, an ISO 17020 accredited inspection body, combines independence, rapid field readiness, and traceable compliant reports. Contact our team to schedule an intervention or request a quote.",
         ctaPrimary: "Request an intervention / Quote",
         ctaEmail: "Contact us directly",
         p1Title: "Qualified personnel",
@@ -832,7 +834,8 @@
         copy: "Copy",
         copied: "Copied ✓",
         copyFailed: "Copy failed",
-        salesLabel: "Mobile & Website",
+        salesLabel: "Mobile, Website & LinkedIn",
+        linkedin: "LinkedIn · BECTIM",
         whatsapp: "Contact on WhatsApp",
         emailBtn: "Request a quote by email",
         mapSubtitle: "Rue Ahmed Assas, Villa N° 06 · El Harrach, Algiers",
@@ -863,27 +866,27 @@
       },
       aboutModal: {
         close: "Close About",
-        eyebrow: "ABOUT · TYPE A INSPECTION BODY",
+        eyebrow: "ABOUT · ISO 17020 ACCREDITED INSPECTION BODY",
         title: "BECTIM.",
         lead: "Precision, independence, rigor — Technical expertise, inspection & testing in Algiers.",
         stat1: "ALGERAC Certificate",
         stat2: "ISO/IEC : 2012 Standard",
-        stat3Val: "Type A",
-        stat3: "Third-party · Type A",
-        p1: "BECTIM is an Algiers-based inspection body providing exclusively independent third-party services: weld inspection by PT, VT and UT, lifting equipment inspection, and commercial inspection of manufactured and agri-food products.",
-        p2: "BECTIM is accredited by ALGERAC (Inspection Department) under ISO/IEC 17020:2012 as a type A inspection body. ALGERAC is signatory to the EA-MLA and ILAC-MRA mutual recognition agreements.",
+        stat3Val: "Accredited",
+        stat3: "ALGERAC · ISO 17020",
+        p1: "BECTIM is an Algiers-based inspection body providing exclusively independent inspection services: weld inspection by PT, VT and UT, lifting equipment inspection, and commercial inspection of manufactured and agri-food products.",
+        p2: "BECTIM is an ISO 17020 accredited inspection body accredited by ALGERAC (Inspection Department, ISO/IEC 17020:2012). ALGERAC is signatory to the EA-MLA and ILAC-MRA mutual recognition agreements.",
         p3: "Accreditation (Certificate N° 2-095) covers only the activities listed in the technical annex (Rev 00).",
         v1: "Technical rigor",
-        v2: "Type A Independence",
+        v2: "ISO 17020 Accredited",
         v3: "Traceability & Proximity",
         ctaPartner: "Get a quote",
         ctaEmail: "Email us directly",
         ctaCatalogue: "Our activities"
       },
       footer: {
-        tagline: "Technical expertise, inspection & testing · ALGERAC N° 2-095 · ISO/IEC 17020:2012.",
+        tagline: "ISO 17020 accredited inspection body · ALGERAC N° 2-095 · ISO/IEC 17020:2012.",
         explore: "Navigation",
-        follow: "Official website",
+        follow: "Social",
         legal: "Legal Notice",
         replay: "Replay intro",
         copyright: "© 2026 BECTIM — All rights reserved. Legal notices: to be completed (RC / NIF / NIS)."
@@ -940,12 +943,12 @@
           kicker: "ALGERAC N° 2-095 · ISO/IEC 17020:2012",
           title: "BECTIM",
           subtitle: [
-            "BECTIM: the accredited inspection body combining technical rigor, responsiveness, traceability and proximity to its clients.",
-            "BECTIM is an Algiers-based inspection body providing exclusively independent third-party services: weld inspection by PT, VT and UT, lifting equipment inspection, and commercial inspection of manufactured and agri-food products.",
+            "BECTIM: the ISO 17020 accredited inspection body combining technical rigor, responsiveness, traceability and proximity to its clients.",
+            "BECTIM is an Algiers-based inspection body providing exclusively independent inspection services: weld inspection by PT, VT and UT, lifting equipment inspection, and commercial inspection of manufactured and agri-food products.",
             "Accredited by ALGERAC (Inspection Department) under ISO/IEC 17020:2012 — Certificate N° 2-095."
           ],
-          mission: "ISO/IEC 17020:2012 • TYPE A • ALGERAC N° 2-095 ↗",
-          loadLabel: "ALGERAC N° 2-095 // TYPE A"
+          mission: "ISO/IEC 17020:2012 • ACCREDITED • ALGERAC N° 2-095 ↗",
+          loadLabel: "ALGERAC N° 2-095 // ISO 17020"
         },
         {
           progressLabel: "NDT (PT · VT · UT)",
@@ -977,7 +980,7 @@
           subName: "Liquid Penetrant (PT)",
           model: "Liquid penetrant testing (PT)",
           badge: "SCOPE NDT · SUB-CATEGORY PT · ALGERAC N° 2-095",
-          condition: "Type A Third-Party · ISO/IEC 17020:2012",
+          condition: "Accredited Body · ISO/IEC 17020:2012",
           price: "On quote",
           summary: "Welded assemblies: during fabrication, in service, after repair, periodic.",
           specs: {
@@ -987,7 +990,7 @@
             battery: "ALGERAC N° 2-095",
             storage: "PRO-INS-PT-001",
             network: "During fabrication, in service, after repair, periodic",
-            protection: "Type A independent third-party inspection body",
+            protection: "ISO 17020 accredited inspection body",
             warranty: "Traceable & compliant ISO/IEC 17020:2012 report"
           }
         },
@@ -995,7 +998,7 @@
           subName: "Visual Testing (VT)",
           model: "Visual testing (VT)",
           badge: "SCOPE NDT · SUB-CATEGORY VT · ALGERAC N° 2-095",
-          condition: "Type A Third-Party · ISO/IEC 17020:2012",
+          condition: "Accredited Body · ISO/IEC 17020:2012",
           price: "On quote",
           summary: "Welded assemblies of industrial equipment and installations.",
           specs: {
@@ -1005,7 +1008,7 @@
             battery: "ALGERAC N° 2-095",
             storage: "PVT.TECH.022",
             network: "Industrial equipment and installations",
-            protection: "Type A independent third-party inspection body",
+            protection: "ISO 17020 accredited inspection body",
             warranty: "Traceable & compliant ISO/IEC 17020:2012 report"
           }
         },
@@ -1013,7 +1016,7 @@
           subName: "Ultrasonic Testing (UT)",
           model: "Ultrasonic testing (UT)",
           badge: "SCOPE NDT · SUB-CATEGORY UT · ALGERAC N° 2-095",
-          condition: "Type A Third-Party · ISO/IEC 17020:2012",
+          condition: "Accredited Body · ISO/IEC 17020:2012",
           price: "On quote",
           summary: "Flaw detection in welded assemblies, thickness measurement.",
           specs: {
@@ -1023,7 +1026,7 @@
             battery: "ALGERAC N° 2-095",
             storage: "PUT.TECH.021",
             network: "Flaw detection & thickness measurement",
-            protection: "Type A independent third-party inspection body",
+            protection: "ISO 17020 accredited inspection body",
             warranty: "Traceable & compliant ISO/IEC 17020:2012 report"
           }
         },
@@ -1041,7 +1044,7 @@
             battery: "ALGERAC N° 2-095",
             storage: "PAPL.Tech.018",
             network: "Overhead & gantry cranes, winches",
-            protection: "Type A independent third-party inspection body",
+            protection: "ISO 17020 accredited inspection body",
             warranty: "Traceable & compliant ISO/IEC 17020:2012 report"
           }
         },
@@ -1059,7 +1062,7 @@
             battery: "ALGERAC N° 2-095",
             storage: "PAPL.Tech.018",
             network: "Forklifts, aerial platforms",
-            protection: "Type A independent third-party inspection body",
+            protection: "ISO 17020 accredited inspection body",
             warranty: "Traceable & compliant ISO/IEC 17020:2012 report"
           }
         },
@@ -1077,7 +1080,7 @@
             battery: "ALGERAC N° 2-095",
             storage: "PAG.TECH.019 / .019.02",
             network: "Quantitative and visual inspection",
-            protection: "Type A independent third-party inspection body",
+            protection: "ISO 17020 accredited inspection body",
             warranty: "Traceable & compliant ISO/IEC 17020:2012 report"
           }
         },
@@ -1095,7 +1098,7 @@
             battery: "ALGERAC N° 2-095",
             storage: "PAG.TECH.019 / .019.01",
             network: "Quantitative and visual inspection",
-            protection: "Type A independent third-party inspection body",
+            protection: "ISO 17020 accredited inspection body",
             warranty: "Traceable & compliant ISO/IEC 17020:2012 report"
           }
         }
@@ -1104,7 +1107,7 @@
     ar: {
       meta: {
         title: "BECTIM — الخبرة التقنية والتفتيش والمراقبة",
-        description: "BECTIM — هيئة تفتيش مستقلة من الطرف الثالث (النوع A) معتمدة من ALGERAC برقم 2-095 وفق معيار ISO/IEC 17020:2012 بالجزائر."
+        description: "BECTIM — هيئة تفتيش معتمدة وفق ISO 17020 من طرف ALGERAC برقم 2-095 بالجزائر."
       },
       intro: {
         sub: "BECTIM <span>• الجزائر</span>",
@@ -1128,7 +1131,7 @@
         closeMenu: "إغلاق القائمة"
       },
       hero: {
-        eyebrow: "هيئة تفتيش مستقلة من الطرف الثالث — النوع A",
+        eyebrow: "هيئة تفتيش معتمدة وفق ISO 17020",
         cta: "أنشطتنا",
         aboutBtn: "حول BECTIM",
         missionLabel: "الاعتماد // ALGERAC N° 2-095",
@@ -1140,7 +1143,7 @@
       trust: {
         stockTitle: "معتمد من ALGERAC",
         stockDesc: "شهادة رقم 2-095 · ISO/IEC 17020:2012",
-        deliveryTitle: "طرف ثالث النوع A",
+        deliveryTitle: "معتمد وفق ISO 17020",
         deliveryDesc: "دقة، استقلالية وصرامة تقنية",
         replyTitle: "تواصل مباشر",
         replyDesc: 'اتصل بنا على <a class="ltr-num" href="tel:+213555012673">0555 01 26 73</a>',
@@ -1165,7 +1168,7 @@
         zoomHint: "انقر للتكبير · اسحب للاستكشاف",
         sheetTitle: "البطاقة التقنية",
         sheetRef: "الإجراء",
-        sheetFooter: "الملحق التقني Rév 00 · هيئة من النوع A",
+        sheetFooter: "الملحق التقني Rév 00 · ISO 17020",
         expand: "تكبير البطاقة",
         selection: "اختيارك"
       },
@@ -1234,7 +1237,7 @@
       },
       service: {
         distTitle: "معتمد. مستقل. موثوق.",
-        distDesc: "BECTIM معتمدة من طرف ALGERAC (قسم التفتيش) وفق معيار ISO/IEC 17020:2012 كهيئة تفتيش من النوع A.",
+        distDesc: "BECTIM هيئة تفتيش معتمدة وفق معيار ISO/IEC 17020:2012 من طرف ALGERAC (قسم التفتيش).",
         warrantyTitle: "اتفاقيات EA-MLA · ILAC-MRA",
         warrantyDesc: "ALGERAC موقّعة على اتفاقيات الاعتراف المتبادل EA-MLA و ILAC-MRA مما يعزز موثوقية تقاريرنا.",
         partnerTitle: "شهادة الاعتماد ALGERAC N° 2-095",
@@ -1242,7 +1245,7 @@
       },
       sav: {
         title: "اعتماد ALGERAC والملحق التقني",
-        p1: "يغطي الاعتماد <strong>ALGERAC N° 2-095 (ISO/IEC 17020:2012 — النوع A)</strong> حصرياً الأنشطة المدرجة في الملحق التقني (Rév 00).",
+        p1: "يغطي الاعتماد <strong>ALGERAC N° 2-095 (هيئة تفتيش معتمدة وفق ISO/IEC 17020:2012)</strong> حصرياً الأنشطة المدرجة في الملحق التقني (Rév 00).",
         p2: 'المقر الاجتماعي والإدارة التقنية:<br><strong>BECTIM</strong><br>شارع أحمد عساس، فيلا رقم 06، الحراش، الجزائر<br>الهاتف: <span class="ltr-num">020 43 45 11</span> · النقال: <span class="ltr-num">0555 01 26 73</span><br>البريد: <a href="mailto:bectim_expertise@bectim.com">bectim_expertise@bectim.com</a> · <a href="mailto:bectim_expertise@yahoo.fr">bectim_expertise@yahoo.fr</a> · الموقع: <a href="https://bectim.com" target="_blank" rel="noopener noreferrer">www.bectim.com</a>',
         p3: "لطلب تدخل أو عرض سعر، يرجى تحديد القطاع ونوع الفحص المطلوب والموقع والآجال.",
         pdfLabel: "شهادة الاعتماد ALGERAC N° 2-095 والملحق التقني (Rév 00)",
@@ -1269,7 +1272,7 @@
       becomePartner: {
         eyebrow: "لماذا تختار BECTIM · ISO/IEC 17020:2012",
         title: "الدقة والاستقلالية والصرامة التقنية.",
-        desc: "تجمع BECTIM بين استقلالية الطرف الثالث من النوع A وسرعة التدخل الميداني وقابلية تتبع التقارير. تواصل معنا لبرمجة تدخل أو طلب عرض سعر.",
+        desc: "تجمع BECTIM، هيئة التفتيش المعتمدة وفق ISO 17020، بين الاستقلالية وسرعة التدخل الميداني وقابلية تتبع التقارير. تواصل معنا لبرمجة تدخل أو طلب عرض سعر.",
         ctaPrimary: "طلب تدخل / عرض سعر",
         ctaEmail: "تواصل معنا مباشرة",
         p1Title: "موارد بشرية مؤهلة",
@@ -1302,7 +1305,8 @@
         copy: "نسخ",
         copied: "تم النسخ ✓",
         copyFailed: "تعذر النسخ",
-        salesLabel: "النقال والموقع الإلكتروني",
+        salesLabel: "النقال، الموقع و LinkedIn",
+        linkedin: "LinkedIn · BECTIM",
         whatsapp: "تواصل عبر واتساب",
         emailBtn: "طلب عرض سعر عبر البريد",
         mapSubtitle: "شارع أحمد عساس، فيلا رقم 06 · الحراش، الجزائر",
@@ -1333,27 +1337,27 @@
       },
       aboutModal: {
         close: "إغلاق",
-        eyebrow: "من نحن · هيئة تفتيش من النوع A",
+        eyebrow: "من نحن · هيئة تفتيش معتمدة وفق ISO 17020",
         title: "BECTIM.",
         lead: "دقة، استقلالية، صرامة — الخبرة التقنية والتفتيش والمراقبة بالجزائر.",
         stat1: "شهادة ALGERAC",
         stat2: "معيار ISO/IEC : 2012",
-        stat3Val: "النوع A",
-        stat3: "طرف ثالث · النوع A",
-        p1: "تقدم BECTIM بالجزائر حصرياً خدمات التفتيش المستقل كطرف ثالث: فحص اللحامات بطرق PT و VT و UT، فحص أجهزة الرفع، ومعاينة المنتجات المصنعة والغذائية.",
-        p2: "BECTIM معتمدة من ALGERAC (قسم التفتيش) وفق ISO/IEC 17020:2012 كهيئة تفتيش من النوع A، وALGERAC موقّعة على اتفاقيات EA-MLA و ILAC-MRA.",
+        stat3Val: "معتمدة",
+        stat3: "ALGERAC · ISO 17020",
+        p1: "تقدم BECTIM بالجزائر حصرياً خدمات التفتيش المستقل: فحص اللحامات بطرق PT و VT و UT، فحص أجهزة الرفع، ومعاينة المنتجات المصنعة والغذائية.",
+        p2: "BECTIM هيئة تفتيش معتمدة وفق ISO 17020 من طرف ALGERAC (قسم التفتيش، ISO/IEC 17020:2012)، وALGERAC موقّعة على اتفاقيات EA-MLA و ILAC-MRA.",
         p3: "يغطي الاعتماد (شهادة رقم 2-095) الأنشطة المذكورة في الملحق التقني (Rév 00) فقط.",
         v1: "الصرامة التقنية",
-        v2: "استقلالية النوع A",
+        v2: "اعتماد ISO 17020",
         v3: "التتبع والقرب",
         ctaPartner: "طلب عرض سعر",
         ctaEmail: "راسلنا عبر البريد",
         ctaCatalogue: "استعراض الأنشطة"
       },
       footer: {
-        tagline: "الخبرة التقنية والتفتيش والمراقبة · ALGERAC N° 2-095 · ISO/IEC 17020:2012.",
+        tagline: "هيئة تفتيش معتمدة وفق ISO 17020 · ALGERAC N° 2-095 · ISO/IEC 17020:2012.",
         explore: "التنقل",
-        follow: "الموقع الرسمي",
+        follow: "الشبكات",
         legal: "البيانات القانونية",
         replay: "إعادة عرض المقدمة",
         copyright: "© 2026 BECTIM — جميع الحقوق محفوظة. البيانات القانونية: للاستكمال (RC / NIF / NIS)."
@@ -1410,12 +1414,12 @@
           kicker: "ALGERAC N° 2-095 · ISO/IEC 17020:2012",
           title: "BECTIM",
           subtitle: [
-            "BECTIM: هيئة التفتيش المعتمدة التي تجمع بين الصرامة التقنية وسرعة الاستجابة وقابلية التتبع والقرب من العميل.",
-            "تقدم BECTIM بالجزائر حصرياً خدمات تفتيش مستقلة كطرف ثالث: فحص اللحامات بـ PT و VT و UT، فحص أجهزة الرفع، ومعاينة المنتجات المصنعة والغذائية.",
+            "BECTIM: هيئة التفتيش المعتمدة وفق ISO 17020 التي تجمع بين الصرامة التقنية وسرعة الاستجابة وقابلية التتبع والقرب من العميل.",
+            "تقدم BECTIM بالجزائر حصرياً خدمات تفتيش مستقلة: فحص اللحامات بـ PT و VT و UT، فحص أجهزة الرفع، ومعاينة المنتجات المصنعة والغذائية.",
             "معتمدة من ALGERAC وفق ISO/IEC 17020:2012 — شهادة رقم 2-095."
           ],
-          mission: "ISO/IEC 17020:2012 • النوع A • ALGERAC N° 2-095 ↗",
-          loadLabel: "ALGERAC N° 2-095 // النوع A"
+          mission: "ISO/IEC 17020:2012 • معتمدة • ALGERAC N° 2-095 ↗",
+          loadLabel: "ALGERAC N° 2-095 // ISO 17020"
         },
         {
           progressLabel: "CND (PT · VT · UT)",
@@ -1447,7 +1451,7 @@
           subName: "السوائل المتغلغلة (PT)",
           model: "الفحص بالسوائل المتغلغلة (PT)",
           badge: "نطاق CND · فئة فرعية PT · ALGERAC N° 2-095",
-          condition: "طرف ثالث النوع A · ISO/IEC 17020:2012",
+          condition: "هيئة معتمدة · ISO/IEC 17020:2012",
           price: "حسب العرض",
           summary: "الوصلات الملحومة: أثناء التصنيع، أثناء الاستغلال، بعد الإصلاح، أو بشكل دوري.",
           specs: {
@@ -1457,7 +1461,7 @@
             battery: "ALGERAC N° 2-095",
             storage: "PRO-INS-PT-001",
             network: "التصنيع، الاستغلال، بعد الإصلاح، دوري",
-            protection: "هيئة تفتيش مستقلة من الطرف الثالث — النوع A",
+            protection: "هيئة تفتيش معتمدة وفق ISO 17020",
             warranty: "تقرير مطابق وقابل للتتبع ISO/IEC 17020:2012"
           }
         },
@@ -1465,7 +1469,7 @@
           subName: "الفحص البصري (VT)",
           model: "الفحص البصري (VT)",
           badge: "نطاق CND · فئة فرعية VT · ALGERAC N° 2-095",
-          condition: "طرف ثالث النوع A · ISO/IEC 17020:2012",
+          condition: "هيئة معتمدة · ISO/IEC 17020:2012",
           price: "حسب العرض",
           summary: "الوصلات الملحومة للمعدات والمنشآت الصناعية.",
           specs: {
@@ -1475,7 +1479,7 @@
             battery: "ALGERAC N° 2-095",
             storage: "PVT.TECH.022",
             network: "المعدات والمنشآت الصناعية",
-            protection: "هيئة تفتيش مستقلة من الطرف الثالث — النوع A",
+            protection: "هيئة تفتيش معتمدة وفق ISO 17020",
             warranty: "تقرير مطابق وقابل للتتبع ISO/IEC 17020:2012"
           }
         },
@@ -1483,7 +1487,7 @@
           subName: "الموجات فوق الصوتية (UT)",
           model: "الفحص بالموجات فوق الصوتية (UT)",
           badge: "نطاق CND · فئة فرعية UT · ALGERAC N° 2-095",
-          condition: "طرف ثالث النوع A · ISO/IEC 17020:2012",
+          condition: "هيئة معتمدة · ISO/IEC 17020:2012",
           price: "حسب العرض",
           summary: "كشف العيوب في الوصلات الملحومة وقياس السماكة.",
           specs: {
@@ -1493,7 +1497,7 @@
             battery: "ALGERAC N° 2-095",
             storage: "PUT.TECH.021",
             network: "كشف العيوب وقياس السماكة",
-            protection: "هيئة تفتيش مستقلة من الطرف الثالث — النوع A",
+            protection: "هيئة تفتيش معتمدة وفق ISO 17020",
             warranty: "تقرير مطابق وقابل للتتبع ISO/IEC 17020:2012"
           }
         },
@@ -1511,7 +1515,7 @@
             battery: "ALGERAC N° 2-095",
             storage: "PAPL.Tech.018",
             network: "الرافعات الجسرية والونشات",
-            protection: "هيئة تفتيش مستقلة من الطرف الثالث — النوع A",
+            protection: "هيئة تفتيش معتمدة وفق ISO 17020",
             warranty: "تقرير مطابق وقابل للتتبع ISO/IEC 17020:2012"
           }
         },
@@ -1529,7 +1533,7 @@
             battery: "ALGERAC N° 2-095",
             storage: "PAPL.Tech.018",
             network: "الرافعات الشوكية والمنصات",
-            protection: "هيئة تفتيش مستقلة من الطرف الثالث — النوع A",
+            protection: "هيئة تفتيش معتمدة وفق ISO 17020",
             warranty: "تقرير مطابق وقابل للتتبع ISO/IEC 17020:2012"
           }
         },
@@ -1547,7 +1551,7 @@
             battery: "ALGERAC N° 2-095",
             storage: "PAG.TECH.019 / .019.02",
             network: "فحص كمي وبصري",
-            protection: "هيئة تفتيش مستقلة من الطرف الثالث — النوع A",
+            protection: "هيئة تفتيش معتمدة وفق ISO 17020",
             warranty: "تقرير مطابق وقابل للتتبع ISO/IEC 17020:2012"
           }
         },
@@ -1565,7 +1569,7 @@
             battery: "ALGERAC N° 2-095",
             storage: "PAG.TECH.019 / .019.01",
             network: "فحص كمي وبصري",
-            protection: "هيئة تفتيش مستقلة من الطرف الثالث — النوع A",
+            protection: "هيئة تفتيش معتمدة وفق ISO 17020",
             warranty: "تقرير مطابق وقابل للتتبع ISO/IEC 17020:2012"
           }
         }
@@ -1929,7 +1933,7 @@
             </div>
             <div class="spec-sheet">
               <header class="spec-sheet-head">
-                <img class="spec-sheet-seal" src="assets/logo/logo.png" alt="">
+                <img class="spec-sheet-seal" src="assets/logo/logo-dark.png" alt="BECTIM" width="46" height="46">
                 <div class="spec-sheet-heading">
                   <p class="spec-sheet-kicker">${dict.explorer.sheetTitle} · <span class="ltr-num">${phone.subCode}</span></p>
                   <h3 class="spec-sheet-title">${phone.model}</h3>
@@ -2733,7 +2737,7 @@
         <p>The website <strong class="ltr-num">www.bectim.com</strong> is published by BECTIM. Additional legal notices: to be completed (RC / NIF / NIS).</p>
         <ul class="legal-list">
           <li><strong>Company name:</strong> BECTIM</li>
-          <li><strong>Activity:</strong> Technical expertise, inspection &amp; testing (Type A third-party inspection body).</li>
+          <li><strong>Activity:</strong> Technical expertise, inspection &amp; testing (ISO 17020 accredited inspection body).</li>
           <li><strong>Accreditation:</strong> ALGERAC N° 2-095 · ISO/IEC 17020:2012.</li>
           <li><strong>Headquarters:</strong> Rue Ahmed Assas, Villa N° 06, El Harrach, Algiers.</li>
           <li><strong>Email address:</strong> <a class="ltr-num" href="mailto:bectim_expertise@bectim.com">bectim_expertise@bectim.com</a> · <a class="ltr-num" href="mailto:bectim_expertise@yahoo.fr">bectim_expertise@yahoo.fr</a></li>
@@ -2743,7 +2747,7 @@
 
       <section class="legal-article">
         <h3><span>02</span> ALGERAC Accreditation Scope</h3>
-        <p>BECTIM is accredited by ALGERAC (Inspection Department) under ISO/IEC 17020:2012 as a type A inspection body. ALGERAC is signatory to the EA-MLA and ILAC-MRA mutual recognition agreements.</p>
+        <p>BECTIM is an ISO 17020 accredited inspection body accredited by ALGERAC (Inspection Department, ISO/IEC 17020:2012). ALGERAC is signatory to the EA-MLA and ILAC-MRA mutual recognition agreements.</p>
         <p>Accreditation covers only the activities listed in the technical annex (Rev 00).</p>
       </section>
 
@@ -2776,7 +2780,7 @@
         <p>يُشرف على نشر الموقع الإلكتروني <strong class="ltr-num">www.bectim.com</strong> شركة BECTIM. البيانات القانونية التكميلية للاستكمال (RC / NIF / NIS).</p>
         <ul class="legal-list">
           <li><strong>التسمية:</strong> BECTIM</li>
-          <li><strong>النشاط:</strong> الخبرة التقنية والتفتيش والمراقبة (هيئة تفتيش مستقلة من النوع A).</li>
+          <li><strong>النشاط:</strong> الخبرة التقنية والتفتيش والمراقبة (هيئة تفتيش معتمدة وفق ISO 17020).</li>
           <li><strong>الاعتماد:</strong> ALGERAC N° 2-095 · ISO/IEC 17020:2012.</li>
           <li><strong>المقر الاجتماعي:</strong> شارع أحمد عساس، فيلا رقم 06، الحراش، الجزائر.</li>
           <li><strong>البريد الإلكتروني:</strong> <a class="ltr-num" href="mailto:bectim_expertise@bectim.com">bectim_expertise@bectim.com</a> · <a class="ltr-num" href="mailto:bectim_expertise@yahoo.fr">bectim_expertise@yahoo.fr</a></li>
@@ -2786,7 +2790,7 @@
 
       <section class="legal-article">
         <h3><span>02</span> نطاق اعتماد ALGERAC</h3>
-        <p>BECTIM معتمدة من ALGERAC (قسم التفتيش) وفق ISO/IEC 17020:2012 كهيئة تفتيش من النوع A، وALGERAC موقّعة على اتفاقيات EA-MLA و ILAC-MRA.</p>
+        <p>BECTIM هيئة تفتيش معتمدة وفق ISO 17020 من طرف ALGERAC (قسم التفتيش، ISO/IEC 17020:2012)، وALGERAC موقّعة على اتفاقيات EA-MLA و ILAC-MRA.</p>
         <p>يغطي الاعتماد حصرياً الأنشطة المدرجة في الملحق التقني (Rév 00).</p>
       </section>
 
@@ -3308,6 +3312,10 @@
     $("#storeDirections").href = STORE.mapsUrl;
     $("#mapDirections").href = STORE.mapsUrl;
     $("#footerMaps").href = STORE.mapsUrl;
+    ["#navLinkedin", "#mobileLinkedin", "#contactLinkedin", "#footerLinkedin"].forEach(selector => {
+      const el = $(selector);
+      if (el) el.href = STORE.linkedinUrl;
+    });
   }
 
   $("#replayIntro").addEventListener("click", () => {
