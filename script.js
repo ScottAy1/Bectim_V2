@@ -1640,6 +1640,8 @@
     if (!lenis) return;
     locked ? lenis.stop() : lenis.start();
   }
+  // Shared with field-updates.js so its lightbox locks scroll the same way (Lenis-aware).
+  window.bectimSetScrollLocked = setScrollLocked;
 
   // Hero slider with a timed progress line.
   function renderHero(keepIndex = false) {

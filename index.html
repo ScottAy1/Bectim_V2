@@ -47,7 +47,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/logo/slogo-clean.png">
   <link rel="preload" as="image" href="assets/logo/logo-hero.png">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=9">
 </head>
 
 <body>
@@ -485,6 +485,18 @@
       </div>
     </section>
 
+    <!-- Actualités & Missions: live field updates (rendered by field-updates.js). -->
+    <section id="actualites" class="updates-section" aria-labelledby="updatesTitle">
+      <header class="section-heading updates-heading">
+        <p class="eyebrow" data-updates-i18n="eyebrow">ACTUALITÉS &amp; MISSIONS · TERRAIN</p>
+        <h2 id="updatesTitle" data-updates-i18n="title">Sur le terrain avec BECTIM.</h2>
+        <p data-updates-i18n="desc">Les dernières interventions de nos inspecteurs : contrôles non destructifs, vérification d’appareils de levage et agréage commercial, en direct de nos missions.</p>
+      </header>
+      <div id="updatesFilters" class="updates-filters" role="group" aria-label="Filtrer les actualités par catégorie"></div>
+      <p id="updatesStatus" class="visually-hidden" role="status" aria-live="polite"></p>
+      <ul id="updatesGrid" class="updates-grid" aria-live="polite"></ul>
+    </section>
+
     <section id="contact" class="contact-section" aria-labelledby="contactTitle">
       <div class="contact-heading">
         <div>
@@ -743,6 +755,36 @@
     </div>
   </div>
 
+  <!-- Actualités & Missions lightbox (populated by field-updates.js). -->
+  <div id="updateModal" class="modal-layer update-layer" role="dialog" aria-modal="true" aria-label="Publication terrain BECTIM" aria-hidden="true">
+    <article class="update-panel" data-lenis-prevent>
+      <button id="closeUpdateModal" class="modal-close" type="button" aria-label="Fermer la publication">×</button>
+      <figure id="updateModalMedia" class="update-modal-media">
+        <img id="updateModalImage" alt="">
+        <span class="reg reg-tl" aria-hidden="true"></span><span class="reg reg-tr" aria-hidden="true"></span><span class="reg reg-bl" aria-hidden="true"></span><span class="reg reg-br" aria-hidden="true"></span>
+      </figure>
+      <div class="update-modal-body">
+        <div class="update-meta">
+          <time id="updateModalDate" class="update-date ltr-num"></time>
+          <span id="updateModalTags" class="update-tags"></span>
+        </div>
+        <p id="updateModalText" class="update-modal-text" dir="auto"></p>
+      </div>
+    </article>
+  </div>
+
+  <!-- Floating corner toast: latest "Actualités & Missions" post (driven by field-updates.js). -->
+  <aside id="newsToast" class="news-toast" aria-label="Notification : dernière actualité BECTIM" aria-live="polite" hidden>
+    <button id="newsToastOpen" class="news-toast-main" type="button" aria-haspopup="dialog">
+      <img id="newsToastThumb" class="news-toast-thumb" alt="" hidden>
+      <span class="news-toast-copy">
+        <span class="news-toast-badge"><i class="news-toast-dot" aria-hidden="true"></i><span id="newsToastBadge">Dernière actualité</span></span>
+        <span id="newsToastText" class="news-toast-text" dir="auto"></span>
+      </span>
+    </button>
+    <button id="newsToastClose" class="news-toast-close" type="button" aria-label="Masquer la notification">×</button>
+  </aside>
+
   <!-- FOOTER START -->
   <footer class="site-footer">
     <img class="footer-watermark" src="assets/logo/slogo-clean.png" alt="" aria-hidden="true">
@@ -785,6 +827,7 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
-  <script src="script.js?v=5"></script>
+  <script src="script.js?v=6"></script>
+  <script src="field-updates.js?v=2"></script>
 </body>
 </html>
